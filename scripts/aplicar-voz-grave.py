@@ -1,4 +1,4 @@
-"""Aplica el timbre grave aprobado a los clips, conservando las fuentes.
+"""Prepara una voz humana clara y natural, conservando las fuentes.
 
 Ejecutar después de importar nuevas grabaciones. Siempre parte de los WAV
 originales preparados, por lo que repetir el proceso no acumula el efecto.
@@ -19,12 +19,16 @@ SOURCE = ROOT / 'frontend/assets/audio/grabaciones'
 MANIFEST = ROOT / 'frontend/grabaciones.js'
 PREFIX = 'window.GrabacionesLectura = '
 manifest = json.loads(MANIFEST.read_text(encoding='utf-8').removeprefix(PREFIX).strip().removesuffix(';'))
-semitones = -2.5
-pitch = 2 ** (semitones / 12)
-filters = (f'rubberband=tempo=1:pitch={pitch:.9f}:formant=shifted:'
-           'pitchq=quality:transients=mixed:detector=soft,'
+# No se altera tono, velocidad ni formantes: los niños escuchan una voz humana
+# natural. Los filtros son deliberadamente suaves para evitar artificios.
+semitones = 0
+filters = ('highpass=f=70,'
+           'afftdn=nr=8:nf=-40,'
+           'equalizer=f=180:t=q:w=1:g=-2,'
+           'equalizer=f=3000:t=q:w=1:g=1.5,'
+           'dynaudnorm=f=200:g=5:p=0.9:m=15,'
            'alimiter=limit=0.95:level=false:latency=true')
-report = {'perfil': 'grave', 'semitonos': semitones, 'tempo': 1, 'clips': []}
+report = {'perfil': 'natural', 'semitonos': semitones, 'tempo': 1, 'clips': []}
 
 # Prepara y valida todo antes de cambiar las rutas usadas por la plataforma.
 with tempfile.TemporaryDirectory(prefix='.voz-grave-', dir=SOURCE) as temporary:
@@ -54,9 +58,9 @@ with tempfile.TemporaryDirectory(prefix='.voz-grave-', dir=SOURCE) as temporary:
     for file in prepared.iterdir():
         shutil.copy2(file, destination / file.name)
 
-manifest['perfilVoz'] = {'nombre': 'grave', 'semitonos': semitones}
+manifest['perfilVoz'] = {'nombre': 'natural', 'semitonos': semitones}
 manifest_tmp = MANIFEST.with_suffix('.js.tmp')
 manifest_tmp.write_text(PREFIX + json.dumps(manifest, ensure_ascii=False, indent=2) + ';\n', encoding='utf-8')
 manifest_tmp.replace(MANIFEST)
 (destination / 'informe-conversion.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
-print(f"Voz grave aplicada a {len(report['clips'])} clips. Fuentes intactas; duración y nivel verificados.")
+print(f"Voz natural preparada en {len(report['clips'])} clips. Fuentes intactas; duración y nivel verificados.")

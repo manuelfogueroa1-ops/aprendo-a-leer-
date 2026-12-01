@@ -10,7 +10,7 @@ const archive = path.join(root, 'dist/win-unpacked/resources/app.asar');
 const packaged = name => asar.extractFile(archive, path.normalize(name));
 const manifest = JSON.parse(packaged('frontend/grabaciones.js').toString().replace('window.GrabacionesLectura = ', '').replace(/;\s*$/, ''));
 assert.equal(Object.keys(manifest.clips).length, 185);
-assert.deepEqual(manifest.perfilVoz, { nombre: 'grave', semitonos: -2.5 });
+assert.deepEqual(manifest.perfilVoz, { nombre: 'natural', semitonos: 0 });
 for (const file of ['backend/sync.js', 'frontend/index.html', 'frontend/fuentes.css', 'frontend/grabaciones.js', 'frontend/voz.js', 'frontend/actividades/actividad.js', 'frontend/actividades/cuento.css',
   ...['letra', 'silabas', 'unir-palabra-imagen', 'letras-iniciales', 'silabas-iniciales', 'cuento'].flatMap(name => [`frontend/actividades/${name}.js`, `frontend/actividades/${name}.html`])]) {
   assert.ok(packaged(file).equals(fs.readFileSync(path.join(root, file))), `Archivo desactualizado: ${file}`);
@@ -24,7 +24,7 @@ const version = require('../package.json').version;
 assert.equal(JSON.parse(packaged('package.json').toString()).version, version);
 const files = asar.listPackage(archive);
 assert.equal(files.some(file => /(?:^|[/\\])\.env$|\.sqlite(?:-|$)/i.test(file)), false, 'El paquete no debe incluir claves ni registros locales.');
-console.log(`OK: paquete ${version}, 185 grabaciones graves y actividades actuales; sin base de datos ni .env.`);
+console.log(`OK: paquete ${version}, 185 grabaciones con tono suave y actividades actuales; sin base de datos ni .env.`);
 
 const temporaryParent = path.join(root, '.tmp-desktop-tests');
 fs.mkdirSync(temporaryParent, { recursive: true });
