@@ -1,0 +1,247 @@
+diff --git a/frontend/app.js b/frontend/app.js
+index e692bf8..85045ab 100644
+--- a/frontend/app.js
++++ b/frontend/app.js
+@@ -169,7 +169,7 @@ async function loadStudentCards() {
+             method: 'POST',
+             body: JSON.stringify({})
+           });
+-          decir(`Hola, ${result.estudiante.Nombre}`);
++          decir('¡Hola! ¡Vamos a aprender!');
+           showStudentActivities(result.estudiante);
+         } catch (error) {
+           status.textContent = error.message;
+diff --git a/frontend/mascota.js b/frontend/mascota.js
+index d19933a..32064dd 100644
+--- a/frontend/mascota.js
++++ b/frontend/mascota.js
+@@ -349,7 +349,7 @@
+     '¡Hola! Soy tu amigo búho 🦉',
+     '¡Tú puedes! Vamos a leer juntos.',
+     '¡Qué bien lo haces!',
+-    'Cada letra te hace más sabio/a.',
++    'Cada letra te hace más sabio o sabia.',
+     '¡Vamos a aprender algo nuevo!'
+   ];
+   let ultima = -1;
+diff --git a/frontend/minijuegos/saltarin.js b/frontend/minijuegos/saltarin.js
+index 8d412ee..726b882 100644
+--- a/frontend/minijuegos/saltarin.js
++++ b/frontend/minijuegos/saltarin.js
+@@ -36,7 +36,11 @@ MJ.registrar('saltarin', {
+     const buho = { x: W / 2, y: H - 30, vy: SALTO, vx: 0, h: alto };
+ 
+     const azar = (a, b) => a + Math.random() * (b - a);
+-    const partesVoz = [{ texto: `Guía al búho con tu dedo o con las flechas. Atrapa las letras de la palabra ${objetivo.palabra}, en orden.` }];
++    const partesVoz = [
++      { texto: 'Guía al búho con tu dedo o con las flechas. Atrapa las letras de la palabra' },
++      { texto: objetivo.palabra },
++      { texto: 'en orden.' }
++    ];
+     const decir = () => ctx.hablarPartes(partesVoz);
+     ctx.instruccion(`Guía al búho para atrapar las letras en orden: ${objetivo.palabra.toUpperCase()}`);
+ 
+diff --git a/frontend/voz.js b/frontend/voz.js
+index e253a48..ade6112 100644
+--- a/frontend/voz.js
++++ b/frontend/voz.js
+@@ -33,7 +33,16 @@
+     return available.find(voice => id(voice) === preferred)
+       || available.sort((a, b) => score(b) - score(a))[0] || null;
+   }
++  // Si ya existe una grabación para este texto exacto (búho, inicio, minijuegos, palabras, cuentos), se usa en vez de la voz sintética.
++  const normalizar = texto => String(texto ?? '').normalize('NFC').toLowerCase().replace(/ñ/g, '~').normalize('NFD')
++    .replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9~]+/g, ' ').trim();
++  function claveDeTexto(texto) {
++    const clave = window.GrabacionesLectura?.textos?.[normalizar(texto)];
++    return clave && clip(clave) ? clave : null;
++  }
+   function crear(texto, { tipo = 'lectura' } = {}) {
++    const claveGrabada = claveDeTexto(texto);
++    if (claveGrabada) return crearGrabacion(claveGrabada);
+     const utterance = typeof SpeechSynthesisUtterance === 'function' ? new SpeechSynthesisUtterance(texto) : new EventTarget();
+     utterance.text = texto;
+     const voice = seleccionada();
+diff --git a/scripts/aplicar-voz-grave.py b/scripts/aplicar-voz-grave.py
+index dbcd88b..8d34a8d 100644
+--- a/scripts/aplicar-voz-grave.py
++++ b/scripts/aplicar-voz-grave.py
+@@ -5,9 +5,11 @@ originales preparados, por lo que repetir el proceso no acumula el efecto.
+ """
+ import hashlib
+ import json
++import re
+ import shutil
+ import subprocess
+ import tempfile
++import unicodedata
+ from pathlib import Path
+ 
+ import numpy as np
+@@ -59,8 +61,25 @@ with tempfile.TemporaryDirectory(prefix='.voz-grave-', dir=SOURCE) as temporary:
+         shutil.copy2(file, destination / file.name)
+ 
+ manifest['perfilVoz'] = {'nombre': 'natural', 'semitonos': semitones}
++
++# Textos que la app dice fuera de las actividades (búho, inicio, minijuegos, palabras, cuentos):
++# frontend/voz.js usa estas grabaciones cuando el texto coincide. Misma normalización que voz.js.
++def normalizar(texto):
++    texto = unicodedata.normalize('NFC', texto).lower().replace('ñ', '~')
++    texto = ''.join(c for c in unicodedata.normalize('NFD', texto) if unicodedata.category(c) != 'Mn')
++    return re.sub(r'[^a-z0-9~]+', ' ', texto).strip()
++
++GUION = ROOT / 'scripts/audios-elevenlabs.json'
++textos = {}
++if GUION.is_file():
++    for clave, valor in json.loads(GUION.read_text(encoding='utf-8')).items():
++        if not re.match(r'(buho|inicio|mj|palabra|cuento)-', clave) or clave not in manifest['clips']:
++            continue
++        texto = valor.get('coincide', valor['texto']) if isinstance(valor, dict) else valor
++        textos.setdefault(normalizar(texto), clave)
++manifest['textos'] = textos
+ manifest_tmp = MANIFEST.with_suffix('.js.tmp')
+ manifest_tmp.write_text(PREFIX + json.dumps(manifest, ensure_ascii=False, indent=2) + ';\n', encoding='utf-8')
+ manifest_tmp.replace(MANIFEST)
+ (destination / 'informe-conversion.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
+-print(f"Voz natural preparada en {len(report['clips'])} clips. Fuentes intactas; duración y nivel verificados.")
++print(f"Voz natural preparada en {len(report['clips'])} clips ({len(textos)} textos de la app enlazados). Fuentes intactas; duración y nivel verificados.")
+diff --git a/scripts/audios-elevenlabs.json b/scripts/audios-elevenlabs.json
+index eddb8f7..0b81fbb 100644
+--- a/scripts/audios-elevenlabs.json
++++ b/scripts/audios-elevenlabs.json
+@@ -1,5 +1,5 @@
+ {
+-  "_nota": "Etiqueta -> texto que dice la voz. Etiquetas = las de frontend/grabaciones.js. Las frases (preguntas, bienvenidas, aciertos, pistas, cierres) salen de los textos que ya muestra cada actividad en el codigo; revisar con las profesoras antes de dar por buena la redaccion. Revisar tambien los nombres de v, w, y, h, q.",
++  "_nota": "Etiqueta -> texto que dice la voz. Etiquetas = las de frontend/grabaciones.js. Las frases (preguntas, bienvenidas, aciertos, pistas, cierres) salen de los textos que ya muestra cada actividad en el codigo; revisar con las profesoras antes de dar por buena la redaccion. Revisar tambien los nombres de v, w, y, h, q. Fuera de las actividades: claves inicio-*, buho-*, mj-*, palabra-* y cuento-*; frontend/voz.js las usa cuando el texto que la app va a decir coincide con el de la etiqueta (campo opcional 'coincide' = texto exacto del codigo si el que se dice es distinto).",
+   "letras-nombre-a": "a",
+   "letras-nombre-b": "be",
+   "letras-nombre-c": "ce",
+@@ -184,5 +184,58 @@
+   "parejas-elegir-palabra": "Ahora elige la palabra correspondiente.",
+   "parejas-reintento": "Esa palabra no corresponde. ¡Prueba otra!",
+   "parejas-acierto": "¡Muy bien! Encontraste la pareja.",
+-  "parejas-final": "¡Terminaste! Uniste todas las parejas."
++  "parejas-final": "¡Terminaste! Uniste todas las parejas.",
++  "inicio-nombre": "¿Cómo te llamas? Toca tu nombre.",
++  "inicio-hola": "¡Hola! ¡Vamos a aprender!",
++  "buho-frase-1": "¡Hola! Soy tu amigo búho.",
++  "buho-frase-2": "¡Tú puedes! Vamos a leer juntos.",
++  "buho-frase-3": "¡Qué bien lo haces!",
++  "buho-frase-4": "Cada letra te hace más sabio o sabia.",
++  "buho-frase-5": "¡Vamos a aprender algo nuevo!",
++  "buho-color-rojo": "¡Ahora soy un búho rojo como una frutilla!",
++  "buho-color-naranja": "¡Soy un búho naranja, brillante como una naranja!",
++  "buho-color-amarillo": "¡Mira, soy amarillo como el sol!",
++  "buho-color-verde": "¡Soy un búho verde, como las hojas del bosque!",
++  "buho-color-turquesa": "¡Soy turquesa, como el agua del mar!",
++  "buho-color-azul": "¡Ahora soy azul como el cielo!",
++  "buho-color-morado": "¡Qué lindo, soy un búho morado!",
++  "buho-color-rosado": "¡Soy rosado, como un algodón de azúcar!",
++  "buho-accesorio-ninguno": "¡Así también me veo bien!",
++  "buho-accesorio-gorro": "¡Con mi gorro de graduación me siento muy sabio!",
++  "buho-accesorio-lentes": "¡Con mis lentes puedo leer todavía mejor!",
++  "buho-accesorio-corona": "¡Soy el rey de las letras con mi corona!",
++  "buho-accesorio-mono": "¡Qué lindo moño, me encanta!",
++  "buho-accesorio-sombrero": "¡Mira mi sombrero, parezco un mago!",
++  "buho-accesorio-gorra": "¡Con mi gorra estoy listo para jugar!",
++  "buho-error-guardar": "Ups, no pude guardar el cambio.",
++  "buho-felicitacion": "¡Excelente trabajo! Terminaste tu actividad. ¡Vamos por la siguiente!",
++  "mj-memoria-letras": "Encuentra cada letra mayúscula con su letra minúscula.",
++  "mj-memoria-palabras": "Encuentra cada dibujo con su palabra.",
++  "mj-mitades": "Toca una pieza con dibujo y luego su otra mitad para formar la palabra.",
++  "mj-lluvia-atrapa": "Atrapa la sílaba",
++  "mj-lluvia-instruccion": "Mueve al búho con tu dedo o con las flechas. ¡Atrapa solo esa sílaba! Cuando atrapes 8, ganas.",
++  "mj-saltarin-instruccion": "Guía al búho con tu dedo o con las flechas. Atrapa las letras de la palabra",
++  "mj-saltarin-orden": "en orden.",
++  "palabra-casa": "casa",
++  "palabra-gato": "gato",
++  "palabra-luna": "luna",
++  "palabra-sapo": "sapo",
++  "palabra-pato": "pato",
++  "palabra-mono": "mono",
++  "palabra-dedo": "dedo",
++  "palabra-dado": "dado",
++  "palabra-mano": "mano",
++  "palabra-mapa": "mapa",
++  "palabra-lupa": "lupa",
++  "palabra-pelota": "pelota",
++  "palabra-tomate": "tomate",
++  "palabra-conejo": "conejo",
++  "palabra-helado": "helado",
++  "palabra-regalo": "regalo",
++  "palabra-mariposa": "mariposa",
++  "palabra-manzana": "manzana",
++  "palabra-caballo": "caballo",
++  "cuento-1": "El gato Michi. Michi es un gato muy chiquito. Vive en una casa con una niña. Todas las mañanas toma leche. Luego juega con una pelota. ¡Qué feliz es Michi!",
++  "cuento-2": "Un día en el parque. Hoy fui al parque con mi mamá. Vi un perro que corría. Sobre un árbol cantaba un pájaro. Comimos un helado de fresa. ¡Fue un día hermoso!",
++  "cuento-3": "La luna y el sol. De día brilla el sol en el cielo azul. De noche sale la luna con sus estrellas. Las nubes pasan despacio. Un pez duerme en el río. ¡Buenas noches!"
+ }
+diff --git a/scripts/importar-grabaciones.py b/scripts/importar-grabaciones.py
+index b760934..bedadaf 100644
+--- a/scripts/importar-grabaciones.py
++++ b/scripts/importar-grabaciones.py
+@@ -70,7 +70,7 @@ if missing_files:
+     parser.error('No se encontraron los archivos: ' + ', '.join(missing_files))
+ families = previous_report.get('familias', []).copy()
+ for file in files:
+-    if not re.fullmatch(r'(letras|silabas|silaba|parejas|encuentra|ordeno)-[\w-]+', file.stem):
++    if not re.fullmatch(r'(letras|silabas|silaba|parejas|encuentra|ordeno|buho|inicio|mj|palabra|cuento)-[\w-]+', file.stem):
+         continue
+     shutil.copy2(file, originals / file.name)
+     try:
+diff --git a/tests/grabaciones-guia.cjs b/tests/grabaciones-guia.cjs
+index 8381b92..411e470 100644
+--- a/tests/grabaciones-guia.cjs
++++ b/tests/grabaciones-guia.cjs
+@@ -165,7 +165,7 @@ const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
+ 
+     const manifest = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../frontend/grabaciones.js'), 'utf8').replace('window.GrabacionesLectura = ', '').replace(/;\s*$/, ''));
+     const keys = Object.keys(manifest.clips).filter(key => /^(parejas|encuentra|ordeno)-/.test(key));
+-    assert.equal(Object.keys(manifest.clips).length, 185);
++    assert.equal(Object.keys(manifest.clips).length, Object.keys(JSON.parse(fs.readFileSync(path.join(__dirname, '../scripts/audios-elevenlabs.json'), 'utf8'))).filter(clave => !clave.startsWith('_')).length);
+     assert.deepEqual(manifest.perfilVoz, { nombre: 'grave', semitonos: -2.5 });
+     const source = fs.readFileSync(path.resolve(__dirname, '../frontend/actividades/silabas.js'), 'utf8');
+     const questions = vm.runInNewContext(source.split('const $')[0] + '; questions');
+diff --git a/tests/grabaciones.cjs b/tests/grabaciones.cjs
+index 76830b4..217f3f7 100644
+--- a/tests/grabaciones.cjs
++++ b/tests/grabaciones.cjs
+@@ -104,7 +104,7 @@ const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
+     assert.equal(JSON.parse(saved.at(-1).detalleResultado).actividad, 'silabas_iniciales');
+     // Todos los clips del manifiesto apuntan a archivos servidos y decodificables.
+     const manifest = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../frontend/grabaciones.js'), 'utf8').replace('window.GrabacionesLectura = ', '').replace(/;\s*$/, ''));
+-    assert.equal(Object.keys(manifest.clips).length, 185);
++    assert.equal(Object.keys(manifest.clips).length, Object.keys(JSON.parse(fs.readFileSync(path.join(__dirname, '../scripts/audios-elevenlabs.json'), 'utf8'))).filter(clave => !clave.startsWith('_')).length);
+     assert.equal(manifest.perfilVoz.nombre, 'grave');
+     for (const recording of Object.values(manifest.clips)) {
+       const response = await context.request.get(recording.url);
+@@ -113,6 +113,6 @@ const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
+     }
+     assert.deepEqual(artificial, [], 'Las dos actividades no solicitan síntesis de voz.');
+     assert.deepEqual(errors, []);
+-    console.log('OK: 185 audios con perfil grave; preguntas y letras, pausa, reintento, bienvenida, sílabas, pista, acierto completo y cierres antes de regresar. Sin síntesis.');
++    console.log('OK: todos los audios con perfil grave; preguntas y letras, pausa, reintento, bienvenida, sílabas, pista, acierto completo y cierres antes de regresar. Sin síntesis.');
+   } finally { await browser.close(); }
+ })().catch(error => { console.error(error); process.exitCode = 1; }).finally(() => server.close());
+diff --git a/tests/instalador-contenido.cjs b/tests/instalador-contenido.cjs
+index 52b195c..6b7157c 100644
+--- a/tests/instalador-contenido.cjs
++++ b/tests/instalador-contenido.cjs
+@@ -9,7 +9,7 @@ const root = path.resolve(__dirname, '..');
+ const archive = path.join(root, 'dist/win-unpacked/resources/app.asar');
+ const packaged = name => asar.extractFile(archive, path.normalize(name));
+ const manifest = JSON.parse(packaged('frontend/grabaciones.js').toString().replace('window.GrabacionesLectura = ', '').replace(/;\s*$/, ''));
+-assert.equal(Object.keys(manifest.clips).length, 185);
++assert.equal(Object.keys(manifest.clips).length, Object.keys(JSON.parse(fs.readFileSync(path.join(__dirname, '../scripts/audios-elevenlabs.json'), 'utf8'))).filter(clave => !clave.startsWith('_')).length);
+ assert.deepEqual(manifest.perfilVoz, { nombre: 'natural', semitonos: 0 });
+ for (const file of ['backend/sync.js', 'frontend/index.html', 'frontend/fuentes.css', 'frontend/grabaciones.js', 'frontend/voz.js', 'frontend/actividades/actividad.js', 'frontend/actividades/cuento.css',
+   ...['letra', 'silabas', 'unir-palabra-imagen', 'letras-iniciales', 'silabas-iniciales', 'cuento'].flatMap(name => [`frontend/actividades/${name}.js`, `frontend/actividades/${name}.html`])]) {
+@@ -24,7 +24,7 @@ const version = require('../package.json').version;
+ assert.equal(JSON.parse(packaged('package.json').toString()).version, version);
+ const files = asar.listPackage(archive);
+ assert.equal(files.some(file => /(?:^|[/\\])\.env$|\.sqlite(?:-|$)/i.test(file)), false, 'El paquete no debe incluir claves ni registros locales.');
+-console.log(`OK: paquete ${version}, 185 grabaciones con tono suave y actividades actuales; sin base de datos ni .env.`);
++console.log(`OK: paquete ${version}, todas las grabaciones con tono suave y actividades actuales; sin base de datos ni .env.`);
+ 
+ const temporaryParent = path.join(root, '.tmp-desktop-tests');
+ fs.mkdirSync(temporaryParent, { recursive: true });

@@ -22,486 +22,6 @@
   ],
   "clips": [
     {
-      "clave": "letras-acierto",
-      "origen": "letras-acierto.ogg",
-      "inicio": 0.0,
-      "fin": 3.5,
-      "duracion": 3.5,
-      "ganancia": 0.873
-    },
-    {
-      "clave": "letras-final",
-      "origen": "letras-final.ogg",
-      "inicio": 0.12,
-      "fin": 5.12,
-      "duracion": 5.0,
-      "ganancia": 0.885
-    },
-    {
-      "clave": "letras-pregunta-a",
-      "origen": "letras-preguntas-a.ogg",
-      "inicio": 0.58,
-      "fin": 6.4,
-      "duracion": 5.82,
-      "ganancia": 1.04
-    },
-    {
-      "clave": "letras-pregunta-b",
-      "origen": "letras-preguntas-b.ogg",
-      "inicio": 0.14,
-      "fin": 5.72,
-      "duracion": 5.58,
-      "ganancia": 0.872
-    },
-    {
-      "clave": "letras-pregunta-c",
-      "origen": "letras-preguntas-c.ogg",
-      "inicio": 0.3,
-      "fin": 6.72,
-      "duracion": 6.42,
-      "ganancia": 0.914
-    },
-    {
-      "clave": "letras-pregunta-d",
-      "origen": "letras-preguntas-d.ogg",
-      "inicio": 0.54,
-      "fin": 6.94,
-      "duracion": 6.4,
-      "ganancia": 0.99
-    },
-    {
-      "clave": "letras-pregunta-e",
-      "origen": "letras-preguntas-e.ogg",
-      "inicio": 0.16,
-      "fin": 6.56,
-      "duracion": 6.4,
-      "ganancia": 1.067
-    },
-    {
-      "clave": "letras-pregunta-f",
-      "origen": "letras-preguntas-f.ogg",
-      "inicio": 0.62,
-      "fin": 7.12,
-      "duracion": 6.5,
-      "ganancia": 0.85
-    },
-    {
-      "clave": "letras-pregunta-g",
-      "origen": "letras-preguntas-g.ogg",
-      "inicio": 0.18,
-      "fin": 6.06,
-      "duracion": 5.88,
-      "ganancia": 0.901
-    },
-    {
-      "clave": "letras-pregunta-h",
-      "origen": "letras-preguntas-h.ogg",
-      "inicio": 0.24,
-      "fin": 6.56,
-      "duracion": 6.32,
-      "ganancia": 0.893
-    },
-    {
-      "clave": "letras-pregunta-i",
-      "origen": "letras-preguntas-i.ogg",
-      "inicio": 0.22,
-      "fin": 6.18,
-      "duracion": 5.96,
-      "ganancia": 0.861
-    },
-    {
-      "clave": "letras-pregunta-j",
-      "origen": "letras-preguntas-j.ogg",
-      "inicio": 0.16,
-      "fin": 6.46,
-      "duracion": 6.3,
-      "ganancia": 0.871
-    },
-    {
-      "clave": "letras-pregunta-k",
-      "origen": "letras-preguntas-k.ogg",
-      "inicio": 0.3,
-      "fin": 6.62,
-      "duracion": 6.32,
-      "ganancia": 0.901
-    },
-    {
-      "clave": "letras-pregunta-l",
-      "origen": "letras-preguntas-l.ogg",
-      "inicio": 0.54,
-      "fin": 7.2,
-      "duracion": 6.66,
-      "ganancia": 0.851
-    },
-    {
-      "clave": "letras-pregunta-m",
-      "origen": "letras-preguntas-m.ogg",
-      "inicio": 0.26,
-      "fin": 6.9,
-      "duracion": 6.64,
-      "ganancia": 0.895
-    },
-    {
-      "clave": "letras-pregunta-n",
-      "origen": "letras-preguntas-n.ogg",
-      "inicio": 0.52,
-      "fin": 7.84,
-      "duracion": 7.32,
-      "ganancia": 0.914
-    },
-    {
-      "clave": "letras-pregunta-o",
-      "origen": "letras-preguntas-o.ogg",
-      "inicio": 0.32,
-      "fin": 6.14,
-      "duracion": 5.82,
-      "ganancia": 0.85
-    },
-    {
-      "clave": "letras-pregunta-p",
-      "origen": "letras-preguntas-p.ogg",
-      "inicio": 0.02,
-      "fin": 6.74,
-      "duracion": 6.72,
-      "ganancia": 0.895
-    },
-    {
-      "clave": "letras-pregunta-q",
-      "origen": "letras-preguntas-q.ogg",
-      "inicio": 0.52,
-      "fin": 7.24,
-      "duracion": 6.72,
-      "ganancia": 0.875
-    },
-    {
-      "clave": "letras-pregunta-r",
-      "origen": "letras-preguntas-r.ogg",
-      "inicio": 0.0,
-      "fin": 6.5,
-      "duracion": 6.5,
-      "ganancia": 0.85
-    },
-    {
-      "clave": "letras-pregunta-s",
-      "origen": "letras-preguntas-s.ogg",
-      "inicio": 0.1,
-      "fin": 6.82,
-      "duracion": 6.72,
-      "ganancia": 0.874
-    },
-    {
-      "clave": "letras-pregunta-t",
-      "origen": "letras-preguntas-t.ogg",
-      "inicio": 0.52,
-      "fin": 7.18,
-      "duracion": 6.66,
-      "ganancia": 0.912
-    },
-    {
-      "clave": "letras-pregunta-u",
-      "origen": "letras-preguntas-u.ogg",
-      "inicio": 0.26,
-      "fin": 7.98,
-      "duracion": 7.72,
-      "ganancia": 0.878
-    },
-    {
-      "clave": "letras-pregunta-v",
-      "origen": "letras-preguntas-v.ogg",
-      "inicio": 0.0,
-      "fin": 6.74,
-      "duracion": 6.74,
-      "ganancia": 0.87
-    },
-    {
-      "clave": "letras-pregunta-w",
-      "origen": "letras-preguntas-w.ogg",
-      "inicio": 0.32,
-      "fin": 6.82,
-      "duracion": 6.5,
-      "ganancia": 0.854
-    },
-    {
-      "clave": "letras-pregunta-x",
-      "origen": "letras-preguntas-x.ogg",
-      "inicio": 0.22,
-      "fin": 6.9,
-      "duracion": 6.68,
-      "ganancia": 0.85
-    },
-    {
-      "clave": "letras-pregunta-y",
-      "origen": "letras-preguntas-y.ogg",
-      "inicio": 0.1,
-      "fin": 6.82,
-      "duracion": 6.72,
-      "ganancia": 0.924
-    },
-    {
-      "clave": "letras-pregunta-z",
-      "origen": "letras-preguntas-z.ogg",
-      "inicio": 0.18,
-      "fin": 6.22,
-      "duracion": 6.04,
-      "ganancia": 0.941
-    },
-    {
-      "clave": "letras-pregunta-ñ",
-      "origen": "letras-preguntas-ñ.ogg",
-      "inicio": 0.48,
-      "fin": 6.66,
-      "duracion": 6.18,
-      "ganancia": 0.85
-    },
-    {
-      "clave": "letras-reintento",
-      "origen": "letras-reintento.ogg",
-      "inicio": 0.04,
-      "fin": 6.74,
-      "duracion": 6.7,
-      "ganancia": 0.89
-    },
-    {
-      "clave": "silabas-acierto",
-      "origen": "silabas-acierto.ogg",
-      "inicio": 0.0,
-      "fin": 5.02,
-      "duracion": 5.02,
-      "ganancia": 1.227
-    },
-    {
-      "clave": "silabas-bienvenida",
-      "origen": "silabas-bienvenida.ogg",
-      "inicio": 0.0,
-      "fin": 11.34,
-      "duracion": 11.34,
-      "ganancia": 0.856
-    },
-    {
-      "clave": "silabas-final",
-      "origen": "silabas-final.ogg",
-      "inicio": 0.26,
-      "fin": 4.52,
-      "duracion": 4.26,
-      "ganancia": 1.073
-    },
-    {
-      "clave": "silabas-pista",
-      "origen": "silabas-pista.ogg",
-      "inicio": 0.12,
-      "fin": 5.0,
-      "duracion": 4.88,
-      "ganancia": 0.85
-    },
-    {
-      "clave": "silabas-pregunta",
-      "origen": "silabas-pregunta.ogg",
-      "inicio": 0.0,
-      "fin": 7.12,
-      "duracion": 7.12,
-      "ganancia": 0.861
-    },
-    {
-      "clave": "silabas-reintento",
-      "origen": "silabas-reintento.ogg",
-      "inicio": 0.4,
-      "fin": 4.98,
-      "duracion": 4.58,
-      "ganancia": 1.12
-    },
-    {
-      "clave": "silabas-repetir",
-      "origen": "silabas-repetir.ogg",
-      "inicio": 0.04,
-      "fin": 2.82,
-      "duracion": 2.78,
-      "ganancia": 0.854
-    },
-    {
-      "clave": "encuentra-acierto",
-      "origen": "encuentra-acierto.ogg",
-      "inicio": 0.08,
-      "fin": 2.12,
-      "duracion": 2.04,
-      "ganancia": 1.419
-    },
-    {
-      "clave": "encuentra-apoyo",
-      "origen": "encuentra-apoyo.ogg",
-      "inicio": 0.0,
-      "fin": 2.3,
-      "duracion": 2.3,
-      "ganancia": 1.485
-    },
-    {
-      "clave": "encuentra-bienvenida",
-      "origen": "encuentra-bienvenida.ogg",
-      "inicio": 0.1,
-      "fin": 3.6,
-      "duracion": 3.5,
-      "ganancia": 0.876
-    },
-    {
-      "clave": "encuentra-final",
-      "origen": "encuentra-final.ogg",
-      "inicio": 0.1,
-      "fin": 2.98,
-      "duracion": 2.88,
-      "ganancia": 1.728
-    },
-    {
-      "clave": "encuentra-instruccion",
-      "origen": "encuentra-instruccion.ogg",
-      "inicio": 0.06,
-      "fin": 3.58,
-      "duracion": 3.52,
-      "ganancia": 1.083
-    },
-    {
-      "clave": "encuentra-pista",
-      "origen": "encuentra-pista.ogg",
-      "inicio": 0.02,
-      "fin": 3.48,
-      "duracion": 3.46,
-      "ganancia": 0.904
-    },
-    {
-      "clave": "encuentra-siguiente",
-      "origen": "encuentra-siguiente.ogg",
-      "inicio": 0.24,
-      "fin": 2.44,
-      "duracion": 2.2,
-      "ganancia": 1.132
-    },
-    {
-      "clave": "ordeno-acierto",
-      "origen": "ordeno-acierto.ogg",
-      "inicio": 0.02,
-      "fin": 1.82,
-      "duracion": 1.8,
-      "ganancia": 0.948
-    },
-    {
-      "clave": "ordeno-bienvenida",
-      "origen": "ordeno-bienvenida.ogg",
-      "inicio": 0.02,
-      "fin": 2.9,
-      "duracion": 2.88,
-      "ganancia": 1.055
-    },
-    {
-      "clave": "ordeno-faltan",
-      "origen": "ordeno-faltan.ogg",
-      "inicio": 0.12,
-      "fin": 3.9,
-      "duracion": 3.78,
-      "ganancia": 1.962
-    },
-    {
-      "clave": "ordeno-final",
-      "origen": "ordeno-final.ogg",
-      "inicio": 0.4,
-      "fin": 3.66,
-      "duracion": 3.26,
-      "ganancia": 1.621
-    },
-    {
-      "clave": "ordeno-instruccion",
-      "origen": "ordeno-instruccion.ogg",
-      "inicio": 0.0,
-      "fin": 5.28,
-      "duracion": 5.28,
-      "ganancia": 0.88
-    },
-    {
-      "clave": "ordeno-pista-quitar",
-      "origen": "ordeno-pista-quitar.ogg",
-      "inicio": 0.02,
-      "fin": 4.52,
-      "duracion": 4.5,
-      "ganancia": 1.269
-    },
-    {
-      "clave": "ordeno-pista",
-      "origen": "ordeno-pista.ogg",
-      "inicio": 0.0,
-      "fin": 3.96,
-      "duracion": 3.96,
-      "ganancia": 0.945
-    },
-    {
-      "clave": "ordeno-quitar",
-      "origen": "ordeno-quitar.ogg",
-      "inicio": 0.02,
-      "fin": 3.16,
-      "duracion": 3.14,
-      "ganancia": 1.279
-    },
-    {
-      "clave": "ordeno-reintento",
-      "origen": "ordeno-reintento.ogg",
-      "inicio": 0.08,
-      "fin": 4.34,
-      "duracion": 4.26,
-      "ganancia": 0.876
-    },
-    {
-      "clave": "ordeno-revisar",
-      "origen": "ordeno-revisar.ogg",
-      "inicio": 0.06,
-      "fin": 2.78,
-      "duracion": 2.72,
-      "ganancia": 0.855
-    },
-    {
-      "clave": "parejas-acierto",
-      "origen": "parejas-acierto.ogg",
-      "inicio": 0.02,
-      "fin": 1.92,
-      "duracion": 1.9,
-      "ganancia": 1.266
-    },
-    {
-      "clave": "parejas-bienvenida",
-      "origen": "parejas-bienvenida.ogg",
-      "inicio": 0.0,
-      "fin": 5.24,
-      "duracion": 5.24,
-      "ganancia": 1.257
-    },
-    {
-      "clave": "parejas-elegir-palabra",
-      "origen": "parejas-elegir-palabra.ogg",
-      "inicio": 0.26,
-      "fin": 3.02,
-      "duracion": 2.76,
-      "ganancia": 1.551
-    },
-    {
-      "clave": "parejas-final",
-      "origen": "parejas-final.ogg",
-      "inicio": 0.0,
-      "fin": 3.24,
-      "duracion": 3.24,
-      "ganancia": 1.77
-    },
-    {
-      "clave": "parejas-primero-imagen",
-      "origen": "parejas-primero-imagen.ogg",
-      "inicio": 0.68,
-      "fin": 4.18,
-      "duracion": 3.5,
-      "ganancia": 1.251
-    },
-    {
-      "clave": "parejas-reintento",
-      "origen": "parejas-reintento.ogg",
-      "inicio": 0.06,
-      "fin": 4.4,
-      "duracion": 4.34,
-      "ganancia": 0.974
-    },
-    {
       "clave": "letras-nombre-a",
       "origen": "letras-nombre-a.mp3",
       "inicio": 0.0,
@@ -1500,6 +1020,918 @@
       "fin": 0.78,
       "duracion": 0.78,
       "ganancia": 2.267
+    },
+    {
+      "clave": "ordeno-final",
+      "origen": "ordeno-final.mp3",
+      "inicio": 0.0,
+      "fin": 4.32,
+      "duracion": 4.47,
+      "ganancia": 0.964
+    },
+    {
+      "clave": "encuentra-acierto",
+      "origen": "encuentra-acierto.mp3",
+      "inicio": 0.0,
+      "fin": 2.64,
+      "duracion": 2.79,
+      "ganancia": 1.083
+    },
+    {
+      "clave": "encuentra-apoyo",
+      "origen": "encuentra-apoyo.mp3",
+      "inicio": 0.0,
+      "fin": 4.0,
+      "duracion": 4.15,
+      "ganancia": 0.94
+    },
+    {
+      "clave": "encuentra-bienvenida",
+      "origen": "encuentra-bienvenida.mp3",
+      "inicio": 0.0,
+      "fin": 2.48,
+      "duracion": 2.63,
+      "ganancia": 0.95
+    },
+    {
+      "clave": "encuentra-final",
+      "origen": "encuentra-final.mp3",
+      "inicio": 0.0,
+      "fin": 3.76,
+      "duracion": 3.91,
+      "ganancia": 0.955
+    },
+    {
+      "clave": "encuentra-instruccion",
+      "origen": "encuentra-instruccion.mp3",
+      "inicio": 0.0,
+      "fin": 4.8,
+      "duracion": 4.95,
+      "ganancia": 1.139
+    },
+    {
+      "clave": "encuentra-pista",
+      "origen": "encuentra-pista.mp3",
+      "inicio": 0.0,
+      "fin": 4.16,
+      "duracion": 4.31,
+      "ganancia": 1.239
+    },
+    {
+      "clave": "encuentra-siguiente",
+      "origen": "encuentra-siguiente.mp3",
+      "inicio": 0.0,
+      "fin": 2.16,
+      "duracion": 2.31,
+      "ganancia": 1.228
+    },
+    {
+      "clave": "letras-acierto",
+      "origen": "letras-acierto.mp3",
+      "inicio": 0.0,
+      "fin": 2.72,
+      "duracion": 2.87,
+      "ganancia": 1.029
+    },
+    {
+      "clave": "letras-final",
+      "origen": "letras-final.mp3",
+      "inicio": 0.0,
+      "fin": 5.68,
+      "duracion": 5.83,
+      "ganancia": 1.078
+    },
+    {
+      "clave": "letras-pregunta-a",
+      "origen": "letras-pregunta-a.mp3",
+      "inicio": 0.0,
+      "fin": 6.56,
+      "duracion": 6.71,
+      "ganancia": 0.971
+    },
+    {
+      "clave": "letras-pregunta-b",
+      "origen": "letras-pregunta-b.mp3",
+      "inicio": 0.0,
+      "fin": 6.48,
+      "duracion": 6.63,
+      "ganancia": 0.992
+    },
+    {
+      "clave": "letras-pregunta-c",
+      "origen": "letras-pregunta-c.mp3",
+      "inicio": 0.0,
+      "fin": 6.64,
+      "duracion": 6.79,
+      "ganancia": 0.99
+    },
+    {
+      "clave": "letras-pregunta-d",
+      "origen": "letras-pregunta-d.mp3",
+      "inicio": 0.0,
+      "fin": 6.56,
+      "duracion": 6.71,
+      "ganancia": 1.017
+    },
+    {
+      "clave": "letras-pregunta-e",
+      "origen": "letras-pregunta-e.mp3",
+      "inicio": 0.0,
+      "fin": 6.72,
+      "duracion": 6.87,
+      "ganancia": 0.991
+    },
+    {
+      "clave": "letras-pregunta-f",
+      "origen": "letras-pregunta-f.mp3",
+      "inicio": 0.0,
+      "fin": 6.64,
+      "duracion": 6.79,
+      "ganancia": 1.013
+    },
+    {
+      "clave": "letras-pregunta-g",
+      "origen": "letras-pregunta-g.mp3",
+      "inicio": 0.0,
+      "fin": 6.56,
+      "duracion": 6.71,
+      "ganancia": 0.984
+    },
+    {
+      "clave": "letras-pregunta-h",
+      "origen": "letras-pregunta-h.mp3",
+      "inicio": 0.0,
+      "fin": 6.64,
+      "duracion": 6.79,
+      "ganancia": 0.969
+    },
+    {
+      "clave": "letras-pregunta-i",
+      "origen": "letras-pregunta-i.mp3",
+      "inicio": 0.0,
+      "fin": 6.56,
+      "duracion": 6.71,
+      "ganancia": 0.971
+    },
+    {
+      "clave": "letras-pregunta-j",
+      "origen": "letras-pregunta-j.mp3",
+      "inicio": 0.0,
+      "fin": 6.64,
+      "duracion": 6.79,
+      "ganancia": 1.066
+    },
+    {
+      "clave": "letras-pregunta-k",
+      "origen": "letras-pregunta-k.mp3",
+      "inicio": 0.0,
+      "fin": 6.48,
+      "duracion": 6.63,
+      "ganancia": 1.013
+    },
+    {
+      "clave": "letras-pregunta-l",
+      "origen": "letras-pregunta-l.mp3",
+      "inicio": 0.0,
+      "fin": 6.48,
+      "duracion": 6.63,
+      "ganancia": 0.989
+    },
+    {
+      "clave": "letras-pregunta-m",
+      "origen": "letras-pregunta-m.mp3",
+      "inicio": 0.0,
+      "fin": 6.8,
+      "duracion": 6.95,
+      "ganancia": 0.984
+    },
+    {
+      "clave": "letras-pregunta-n",
+      "origen": "letras-pregunta-n.mp3",
+      "inicio": 0.0,
+      "fin": 6.48,
+      "duracion": 6.63,
+      "ganancia": 1.064
+    },
+    {
+      "clave": "letras-pregunta-o",
+      "origen": "letras-pregunta-o.mp3",
+      "inicio": 0.0,
+      "fin": 6.72,
+      "duracion": 6.87,
+      "ganancia": 1.013
+    },
+    {
+      "clave": "letras-pregunta-p",
+      "origen": "letras-pregunta-p.mp3",
+      "inicio": 0.0,
+      "fin": 6.64,
+      "duracion": 6.79,
+      "ganancia": 1.099
+    },
+    {
+      "clave": "letras-pregunta-q",
+      "origen": "letras-pregunta-q.mp3",
+      "inicio": 0.0,
+      "fin": 6.64,
+      "duracion": 6.79,
+      "ganancia": 1.027
+    },
+    {
+      "clave": "letras-pregunta-r",
+      "origen": "letras-pregunta-r.mp3",
+      "inicio": 0.0,
+      "fin": 6.56,
+      "duracion": 6.71,
+      "ganancia": 1.064
+    },
+    {
+      "clave": "letras-pregunta-s",
+      "origen": "letras-pregunta-s.mp3",
+      "inicio": 0.0,
+      "fin": 6.56,
+      "duracion": 6.71,
+      "ganancia": 1.021
+    },
+    {
+      "clave": "letras-pregunta-t",
+      "origen": "letras-pregunta-t.mp3",
+      "inicio": 0.0,
+      "fin": 6.64,
+      "duracion": 6.79,
+      "ganancia": 1.037
+    },
+    {
+      "clave": "letras-pregunta-u",
+      "origen": "letras-pregunta-u.mp3",
+      "inicio": 0.0,
+      "fin": 6.72,
+      "duracion": 6.87,
+      "ganancia": 0.984
+    },
+    {
+      "clave": "letras-pregunta-v",
+      "origen": "letras-pregunta-v.mp3",
+      "inicio": 0.0,
+      "fin": 6.56,
+      "duracion": 6.71,
+      "ganancia": 0.996
+    },
+    {
+      "clave": "letras-pregunta-w",
+      "origen": "letras-pregunta-w.mp3",
+      "inicio": 0.0,
+      "fin": 6.56,
+      "duracion": 6.71,
+      "ganancia": 0.995
+    },
+    {
+      "clave": "letras-pregunta-x",
+      "origen": "letras-pregunta-x.mp3",
+      "inicio": 0.0,
+      "fin": 6.8,
+      "duracion": 6.95,
+      "ganancia": 0.991
+    },
+    {
+      "clave": "letras-pregunta-y",
+      "origen": "letras-pregunta-y.mp3",
+      "inicio": 0.0,
+      "fin": 6.48,
+      "duracion": 6.63,
+      "ganancia": 1.038
+    },
+    {
+      "clave": "letras-pregunta-z",
+      "origen": "letras-pregunta-z.mp3",
+      "inicio": 0.0,
+      "fin": 6.64,
+      "duracion": 6.79,
+      "ganancia": 0.979
+    },
+    {
+      "clave": "letras-pregunta-ñ",
+      "origen": "letras-pregunta-ñ.mp3",
+      "inicio": 0.0,
+      "fin": 6.48,
+      "duracion": 6.63,
+      "ganancia": 1.035
+    },
+    {
+      "clave": "letras-reintento",
+      "origen": "letras-reintento.mp3",
+      "inicio": 0.0,
+      "fin": 5.28,
+      "duracion": 5.43,
+      "ganancia": 1.062
+    },
+    {
+      "clave": "ordeno-acierto",
+      "origen": "ordeno-acierto.mp3",
+      "inicio": 0.0,
+      "fin": 2.64,
+      "duracion": 2.79,
+      "ganancia": 0.968
+    },
+    {
+      "clave": "ordeno-bienvenida",
+      "origen": "ordeno-bienvenida.mp3",
+      "inicio": 0.0,
+      "fin": 2.32,
+      "duracion": 2.47,
+      "ganancia": 0.987
+    },
+    {
+      "clave": "ordeno-faltan",
+      "origen": "ordeno-faltan.mp3",
+      "inicio": 0.0,
+      "fin": 2.96,
+      "duracion": 3.11,
+      "ganancia": 1.155
+    },
+    {
+      "clave": "ordeno-instruccion",
+      "origen": "ordeno-instruccion.mp3",
+      "inicio": 0.0,
+      "fin": 4.08,
+      "duracion": 4.23,
+      "ganancia": 1.357
+    },
+    {
+      "clave": "ordeno-pista-quitar",
+      "origen": "ordeno-pista-quitar.mp3",
+      "inicio": 0.0,
+      "fin": 4.56,
+      "duracion": 4.71,
+      "ganancia": 1.143
+    },
+    {
+      "clave": "ordeno-pista",
+      "origen": "ordeno-pista.mp3",
+      "inicio": 0.0,
+      "fin": 3.6,
+      "duracion": 3.75,
+      "ganancia": 1.248
+    },
+    {
+      "clave": "ordeno-quitar",
+      "origen": "ordeno-quitar.mp3",
+      "inicio": 0.0,
+      "fin": 3.04,
+      "duracion": 3.19,
+      "ganancia": 1.101
+    },
+    {
+      "clave": "ordeno-reintento",
+      "origen": "ordeno-reintento.mp3",
+      "inicio": 0.0,
+      "fin": 3.12,
+      "duracion": 3.27,
+      "ganancia": 1.104
+    },
+    {
+      "clave": "ordeno-revisar",
+      "origen": "ordeno-revisar.mp3",
+      "inicio": 0.0,
+      "fin": 3.44,
+      "duracion": 3.59,
+      "ganancia": 0.963
+    },
+    {
+      "clave": "parejas-acierto",
+      "origen": "parejas-acierto.mp3",
+      "inicio": 0.0,
+      "fin": 2.4,
+      "duracion": 2.55,
+      "ganancia": 1.08
+    },
+    {
+      "clave": "parejas-bienvenida",
+      "origen": "parejas-bienvenida.mp3",
+      "inicio": 0.0,
+      "fin": 4.24,
+      "duracion": 4.39,
+      "ganancia": 0.971
+    },
+    {
+      "clave": "parejas-elegir-palabra",
+      "origen": "parejas-elegir-palabra.mp3",
+      "inicio": 0.0,
+      "fin": 2.28,
+      "duracion": 2.43,
+      "ganancia": 1.061
+    },
+    {
+      "clave": "parejas-final",
+      "origen": "parejas-final.mp3",
+      "inicio": 0.0,
+      "fin": 2.96,
+      "duracion": 3.11,
+      "ganancia": 0.983
+    },
+    {
+      "clave": "parejas-primero-imagen",
+      "origen": "parejas-primero-imagen.mp3",
+      "inicio": 0.0,
+      "fin": 1.76,
+      "duracion": 1.91,
+      "ganancia": 1.348
+    },
+    {
+      "clave": "parejas-reintento",
+      "origen": "parejas-reintento.mp3",
+      "inicio": 0.0,
+      "fin": 2.72,
+      "duracion": 2.87,
+      "ganancia": 1.046
+    },
+    {
+      "clave": "silabas-acierto",
+      "origen": "silabas-acierto.mp3",
+      "inicio": 0.0,
+      "fin": 2.72,
+      "duracion": 2.87,
+      "ganancia": 0.998
+    },
+    {
+      "clave": "silabas-bienvenida",
+      "origen": "silabas-bienvenida.mp3",
+      "inicio": 0.0,
+      "fin": 9.04,
+      "duracion": 9.19,
+      "ganancia": 0.979
+    },
+    {
+      "clave": "silabas-final",
+      "origen": "silabas-final.mp3",
+      "inicio": 0.0,
+      "fin": 4.24,
+      "duracion": 4.39,
+      "ganancia": 0.943
+    },
+    {
+      "clave": "silabas-pista",
+      "origen": "silabas-pista.mp3",
+      "inicio": 0.0,
+      "fin": 3.44,
+      "duracion": 3.59,
+      "ganancia": 1.017
+    },
+    {
+      "clave": "silabas-pregunta",
+      "origen": "silabas-pregunta.mp3",
+      "inicio": 0.0,
+      "fin": 3.44,
+      "duracion": 3.59,
+      "ganancia": 1.292
+    },
+    {
+      "clave": "silabas-reintento",
+      "origen": "silabas-reintento.mp3",
+      "inicio": 0.0,
+      "fin": 3.36,
+      "duracion": 3.51,
+      "ganancia": 1.01
+    },
+    {
+      "clave": "silabas-repetir",
+      "origen": "silabas-repetir.mp3",
+      "inicio": 0.0,
+      "fin": 1.14,
+      "duracion": 1.29,
+      "ganancia": 1.559
+    },
+    {
+      "clave": "buho-accesorio-corona",
+      "origen": "buho-accesorio-corona.mp3",
+      "inicio": 0.08,
+      "fin": 2.62,
+      "duracion": 2.69,
+      "ganancia": 0.946
+    },
+    {
+      "clave": "buho-accesorio-gorra",
+      "origen": "buho-accesorio-gorra.mp3",
+      "inicio": 0.0,
+      "fin": 2.5,
+      "duracion": 2.65,
+      "ganancia": 0.959
+    },
+    {
+      "clave": "buho-accesorio-gorro",
+      "origen": "buho-accesorio-gorro.mp3",
+      "inicio": 0.0,
+      "fin": 3.02,
+      "duracion": 3.17,
+      "ganancia": 1.334
+    },
+    {
+      "clave": "buho-accesorio-lentes",
+      "origen": "buho-accesorio-lentes.mp3",
+      "inicio": 0.0,
+      "fin": 2.72,
+      "duracion": 2.87,
+      "ganancia": 1.132
+    },
+    {
+      "clave": "buho-accesorio-mono",
+      "origen": "buho-accesorio-mono.mp3",
+      "inicio": 0.0,
+      "fin": 2.4,
+      "duracion": 2.55,
+      "ganancia": 1.384
+    },
+    {
+      "clave": "buho-accesorio-ninguno",
+      "origen": "buho-accesorio-ninguno.mp3",
+      "inicio": 0.0,
+      "fin": 1.82,
+      "duracion": 1.97,
+      "ganancia": 1.263
+    },
+    {
+      "clave": "buho-accesorio-sombrero",
+      "origen": "buho-accesorio-sombrero.mp3",
+      "inicio": 0.0,
+      "fin": 2.4,
+      "duracion": 2.55,
+      "ganancia": 1.048
+    },
+    {
+      "clave": "buho-color-amarillo",
+      "origen": "buho-color-amarillo.mp3",
+      "inicio": 0.0,
+      "fin": 2.32,
+      "duracion": 2.47,
+      "ganancia": 1.205
+    },
+    {
+      "clave": "buho-color-azul",
+      "origen": "buho-color-azul.mp3",
+      "inicio": 0.0,
+      "fin": 2.22,
+      "duracion": 2.37,
+      "ganancia": 1.212
+    },
+    {
+      "clave": "buho-color-morado",
+      "origen": "buho-color-morado.mp3",
+      "inicio": 0.0,
+      "fin": 2.64,
+      "duracion": 2.79,
+      "ganancia": 1.362
+    },
+    {
+      "clave": "buho-color-naranja",
+      "origen": "buho-color-naranja.mp3",
+      "inicio": 0.02,
+      "fin": 3.6,
+      "duracion": 3.73,
+      "ganancia": 0.993
+    },
+    {
+      "clave": "buho-color-rojo",
+      "origen": "buho-color-rojo.mp3",
+      "inicio": 0.0,
+      "fin": 2.94,
+      "duracion": 3.09,
+      "ganancia": 1.16
+    },
+    {
+      "clave": "buho-color-rosado",
+      "origen": "buho-color-rosado.mp3",
+      "inicio": 0.0,
+      "fin": 2.9,
+      "duracion": 3.05,
+      "ganancia": 1.174
+    },
+    {
+      "clave": "buho-color-turquesa",
+      "origen": "buho-color-turquesa.mp3",
+      "inicio": 0.0,
+      "fin": 2.56,
+      "duracion": 2.71,
+      "ganancia": 1.002
+    },
+    {
+      "clave": "buho-color-verde",
+      "origen": "buho-color-verde.mp3",
+      "inicio": 0.0,
+      "fin": 3.04,
+      "duracion": 3.19,
+      "ganancia": 1.257
+    },
+    {
+      "clave": "buho-error-guardar",
+      "origen": "buho-error-guardar.mp3",
+      "inicio": 0.0,
+      "fin": 2.24,
+      "duracion": 2.39,
+      "ganancia": 1.384
+    },
+    {
+      "clave": "buho-felicitacion",
+      "origen": "buho-felicitacion.mp3",
+      "inicio": 0.0,
+      "fin": 4.4,
+      "duracion": 4.55,
+      "ganancia": 0.941
+    },
+    {
+      "clave": "buho-frase-1",
+      "origen": "buho-frase-1.mp3",
+      "inicio": 0.0,
+      "fin": 2.0,
+      "duracion": 2.15,
+      "ganancia": 1.02
+    },
+    {
+      "clave": "buho-frase-2",
+      "origen": "buho-frase-2.mp3",
+      "inicio": 0.0,
+      "fin": 2.64,
+      "duracion": 2.79,
+      "ganancia": 0.944
+    },
+    {
+      "clave": "buho-frase-3",
+      "origen": "buho-frase-3.mp3",
+      "inicio": 0.0,
+      "fin": 1.46,
+      "duracion": 1.61,
+      "ganancia": 1.068
+    },
+    {
+      "clave": "buho-frase-4",
+      "origen": "buho-frase-4.mp3",
+      "inicio": 0.0,
+      "fin": 2.74,
+      "duracion": 2.89,
+      "ganancia": 1.005
+    },
+    {
+      "clave": "buho-frase-5",
+      "origen": "buho-frase-5.mp3",
+      "inicio": 0.02,
+      "fin": 1.88,
+      "duracion": 2.01,
+      "ganancia": 0.955
+    },
+    {
+      "clave": "cuento-1",
+      "origen": "cuento-1.mp3",
+      "inicio": 0.0,
+      "fin": 11.92,
+      "duracion": 12.07,
+      "ganancia": 0.989
+    },
+    {
+      "clave": "cuento-2",
+      "origen": "cuento-2.mp3",
+      "inicio": 0.0,
+      "fin": 11.04,
+      "duracion": 11.19,
+      "ganancia": 0.955
+    },
+    {
+      "clave": "cuento-3",
+      "origen": "cuento-3.mp3",
+      "inicio": 0.0,
+      "fin": 13.04,
+      "duracion": 13.19,
+      "ganancia": 1.035
+    },
+    {
+      "clave": "inicio-hola",
+      "origen": "inicio-hola.mp3",
+      "inicio": 0.0,
+      "fin": 2.0,
+      "duracion": 2.15,
+      "ganancia": 0.985
+    },
+    {
+      "clave": "inicio-nombre",
+      "origen": "inicio-nombre.mp3",
+      "inicio": 0.0,
+      "fin": 2.24,
+      "duracion": 2.39,
+      "ganancia": 1.109
+    },
+    {
+      "clave": "mj-lluvia-atrapa",
+      "origen": "mj-lluvia-atrapa.mp3",
+      "inicio": 0.0,
+      "fin": 1.44,
+      "duracion": 1.59,
+      "ganancia": 1.077
+    },
+    {
+      "clave": "mj-lluvia-instruccion",
+      "origen": "mj-lluvia-instruccion.mp3",
+      "inicio": 0.0,
+      "fin": 6.4,
+      "duracion": 6.55,
+      "ganancia": 0.977
+    },
+    {
+      "clave": "mj-memoria-letras",
+      "origen": "mj-memoria-letras.mp3",
+      "inicio": 0.0,
+      "fin": 3.36,
+      "duracion": 3.51,
+      "ganancia": 1.177
+    },
+    {
+      "clave": "mj-memoria-palabras",
+      "origen": "mj-memoria-palabras.mp3",
+      "inicio": 0.0,
+      "fin": 2.48,
+      "duracion": 2.63,
+      "ganancia": 1.264
+    },
+    {
+      "clave": "mj-mitades",
+      "origen": "mj-mitades.mp3",
+      "inicio": 0.0,
+      "fin": 4.32,
+      "duracion": 4.47,
+      "ganancia": 1.165
+    },
+    {
+      "clave": "mj-saltarin-instruccion",
+      "origen": "mj-saltarin-instruccion.mp3",
+      "inicio": 0.0,
+      "fin": 5.12,
+      "duracion": 5.27,
+      "ganancia": 1.118
+    },
+    {
+      "clave": "mj-saltarin-orden",
+      "origen": "mj-saltarin-orden.mp3",
+      "inicio": 0.0,
+      "fin": 1.12,
+      "duracion": 1.27,
+      "ganancia": 1.133
+    },
+    {
+      "clave": "palabra-caballo",
+      "origen": "palabra-caballo.mp3",
+      "inicio": 0.0,
+      "fin": 0.8,
+      "duracion": 0.95,
+      "ganancia": 0.998
+    },
+    {
+      "clave": "palabra-casa",
+      "origen": "palabra-casa.mp3",
+      "inicio": 0.0,
+      "fin": 0.8,
+      "duracion": 0.95,
+      "ganancia": 0.958
+    },
+    {
+      "clave": "palabra-conejo",
+      "origen": "palabra-conejo.mp3",
+      "inicio": 0.0,
+      "fin": 0.88,
+      "duracion": 1.03,
+      "ganancia": 1.209
+    },
+    {
+      "clave": "palabra-dado",
+      "origen": "palabra-dado.mp3",
+      "inicio": 0.0,
+      "fin": 0.8,
+      "duracion": 0.95,
+      "ganancia": 1.055
+    },
+    {
+      "clave": "palabra-dedo",
+      "origen": "palabra-dedo.mp3",
+      "inicio": 0.0,
+      "fin": 0.8,
+      "duracion": 0.95,
+      "ganancia": 1.138
+    },
+    {
+      "clave": "palabra-gato",
+      "origen": "palabra-gato.mp3",
+      "inicio": 0.0,
+      "fin": 0.8,
+      "duracion": 0.95,
+      "ganancia": 1.0
+    },
+    {
+      "clave": "palabra-helado",
+      "origen": "palabra-helado.mp3",
+      "inicio": 0.0,
+      "fin": 0.96,
+      "duracion": 1.11,
+      "ganancia": 0.98
+    },
+    {
+      "clave": "palabra-luna",
+      "origen": "palabra-luna.mp3",
+      "inicio": 0.0,
+      "fin": 0.88,
+      "duracion": 1.03,
+      "ganancia": 1.416
+    },
+    {
+      "clave": "palabra-lupa",
+      "origen": "palabra-lupa.mp3",
+      "inicio": 0.0,
+      "fin": 0.88,
+      "duracion": 1.03,
+      "ganancia": 1.599
+    },
+    {
+      "clave": "palabra-mano",
+      "origen": "palabra-mano.mp3",
+      "inicio": 0.0,
+      "fin": 0.8,
+      "duracion": 0.95,
+      "ganancia": 1.323
+    },
+    {
+      "clave": "palabra-manzana",
+      "origen": "palabra-manzana.mp3",
+      "inicio": 0.0,
+      "fin": 1.04,
+      "duracion": 1.19,
+      "ganancia": 1.297
+    },
+    {
+      "clave": "palabra-mapa",
+      "origen": "palabra-mapa.mp3",
+      "inicio": 0.0,
+      "fin": 0.8,
+      "duracion": 0.95,
+      "ganancia": 1.071
+    },
+    {
+      "clave": "palabra-mariposa",
+      "origen": "palabra-mariposa.mp3",
+      "inicio": 0.0,
+      "fin": 0.96,
+      "duracion": 1.11,
+      "ganancia": 1.623
+    },
+    {
+      "clave": "palabra-mono",
+      "origen": "palabra-mono.mp3",
+      "inicio": 0.0,
+      "fin": 0.8,
+      "duracion": 0.95,
+      "ganancia": 1.288
+    },
+    {
+      "clave": "palabra-pato",
+      "origen": "palabra-pato.mp3",
+      "inicio": 0.0,
+      "fin": 0.72,
+      "duracion": 0.87,
+      "ganancia": 1.068
+    },
+    {
+      "clave": "palabra-pelota",
+      "origen": "palabra-pelota.mp3",
+      "inicio": 0.0,
+      "fin": 0.88,
+      "duracion": 1.03,
+      "ganancia": 1.15
+    },
+    {
+      "clave": "palabra-regalo",
+      "origen": "palabra-regalo.mp3",
+      "inicio": 0.0,
+      "fin": 1.04,
+      "duracion": 1.19,
+      "ganancia": 1.025
+    },
+    {
+      "clave": "palabra-sapo",
+      "origen": "palabra-sapo.mp3",
+      "inicio": 0.0,
+      "fin": 0.88,
+      "duracion": 1.03,
+      "ganancia": 1.034
+    },
+    {
+      "clave": "palabra-tomate",
+      "origen": "palabra-tomate.mp3",
+      "inicio": 0.0,
+      "fin": 0.8,
+      "duracion": 0.95,
+      "ganancia": 1.175
+    },
+    {
+      "clave": "inicio-premio",
+      "origen": "inicio-premio.mp3",
+      "inicio": 0.0,
+      "fin": 2.92,
+      "duracion": 3.07,
+      "ganancia": 0.964
     }
   ],
   "bienvenidaLetrasDisponible": false

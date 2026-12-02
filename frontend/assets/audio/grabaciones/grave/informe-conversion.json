@@ -5,15 +5,15 @@
   "clips": [
     {
       "clave": "letras-acierto",
-      "duracion": 3.5,
-      "pico": 0.899,
-      "sha256": "6f26e5d2f9fb"
+      "duracion": 2.87,
+      "pico": 0.8988,
+      "sha256": "0a4a2ed99e66"
     },
     {
       "clave": "letras-final",
-      "duracion": 5.0,
-      "pico": 0.8989,
-      "sha256": "1de1de4d8008"
+      "duracion": 5.83,
+      "pico": 0.899,
+      "sha256": "37b6ebcdcb16"
     },
     {
       "clave": "letras-nombre-a",
@@ -179,183 +179,183 @@
     },
     {
       "clave": "letras-pregunta-a",
-      "duracion": 5.82,
+      "duracion": 6.71,
       "pico": 0.8989,
-      "sha256": "df940825f45e"
+      "sha256": "a99e609497bb"
     },
     {
       "clave": "letras-pregunta-b",
-      "duracion": 5.58,
-      "pico": 0.8987,
-      "sha256": "8d1129fcd49a"
+      "duracion": 6.63,
+      "pico": 0.8988,
+      "sha256": "58c38485f717"
     },
     {
       "clave": "letras-pregunta-c",
-      "duracion": 6.42,
-      "pico": 0.8988,
-      "sha256": "107360ed1564"
+      "duracion": 6.79,
+      "pico": 0.8989,
+      "sha256": "85d87f1caab4"
     },
     {
       "clave": "letras-pregunta-d",
-      "duracion": 6.4,
-      "pico": 0.8989,
-      "sha256": "d58faec2adbe"
+      "duracion": 6.71,
+      "pico": 0.8988,
+      "sha256": "ae5b721b9241"
     },
     {
       "clave": "letras-pregunta-e",
-      "duracion": 6.4,
-      "pico": 0.8987,
-      "sha256": "798e39801ce2"
+      "duracion": 6.87,
+      "pico": 0.8989,
+      "sha256": "a047faba1e8d"
     },
     {
       "clave": "letras-pregunta-f",
-      "duracion": 6.5,
+      "duracion": 6.79,
       "pico": 0.899,
-      "sha256": "662da76e9a69"
+      "sha256": "cf1fa1933998"
     },
     {
       "clave": "letras-pregunta-g",
-      "duracion": 5.88,
+      "duracion": 6.71,
       "pico": 0.8988,
-      "sha256": "263036d25c77"
+      "sha256": "889f648aca23"
     },
     {
       "clave": "letras-pregunta-h",
-      "duracion": 6.32,
-      "pico": 0.8988,
-      "sha256": "054642b9a6f3"
+      "duracion": 6.79,
+      "pico": 0.899,
+      "sha256": "1a2fde7f525f"
     },
     {
       "clave": "letras-pregunta-i",
-      "duracion": 5.96,
-      "pico": 0.8986,
-      "sha256": "3e0d8f74c63b"
+      "duracion": 6.71,
+      "pico": 0.8988,
+      "sha256": "12f113eeb23d"
     },
     {
       "clave": "letras-pregunta-j",
-      "duracion": 6.3,
+      "duracion": 6.79,
       "pico": 0.899,
-      "sha256": "80493bfd86a5"
+      "sha256": "2ada7363c705"
     },
     {
       "clave": "letras-pregunta-k",
-      "duracion": 6.32,
-      "pico": 0.8987,
-      "sha256": "3e9569c47980"
+      "duracion": 6.63,
+      "pico": 0.8989,
+      "sha256": "d057baece70e"
     },
     {
       "clave": "letras-pregunta-l",
-      "duracion": 6.66,
-      "pico": 0.8989,
-      "sha256": "6be6ed89ef2e"
+      "duracion": 6.63,
+      "pico": 0.899,
+      "sha256": "132da20b9f52"
     },
     {
       "clave": "letras-pregunta-m",
-      "duracion": 6.64,
+      "duracion": 6.95,
       "pico": 0.8989,
-      "sha256": "b98960c589cf"
+      "sha256": "b4522e290063"
     },
     {
       "clave": "letras-pregunta-n",
-      "duracion": 7.32,
-      "pico": 0.8988,
-      "sha256": "ec556cd3f654"
+      "duracion": 6.63,
+      "pico": 0.899,
+      "sha256": "9f1f1dedb2fd"
     },
     {
       "clave": "letras-pregunta-o",
-      "duracion": 5.82,
-      "pico": 0.899,
-      "sha256": "cc7a59622667"
+      "duracion": 6.87,
+      "pico": 0.8986,
+      "sha256": "c99451a19c07"
     },
     {
       "clave": "letras-pregunta-p",
-      "duracion": 6.72,
+      "duracion": 6.79,
       "pico": 0.899,
-      "sha256": "c422114aeed8"
+      "sha256": "32391828d028"
     },
     {
       "clave": "letras-pregunta-q",
-      "duracion": 6.72,
-      "pico": 0.8988,
-      "sha256": "fedbd833a192"
+      "duracion": 6.79,
+      "pico": 0.8986,
+      "sha256": "617ff76ce995"
     },
     {
       "clave": "letras-pregunta-r",
-      "duracion": 6.5,
-      "pico": 0.8989,
-      "sha256": "6303c9cca09e"
+      "duracion": 6.71,
+      "pico": 0.899,
+      "sha256": "491f13dd398e"
     },
     {
       "clave": "letras-pregunta-s",
-      "duracion": 6.72,
-      "pico": 0.899,
-      "sha256": "52a8a299e732"
+      "duracion": 6.71,
+      "pico": 0.8989,
+      "sha256": "09138d04fc67"
     },
     {
       "clave": "letras-pregunta-t",
-      "duracion": 6.66,
-      "pico": 0.899,
-      "sha256": "158bdda2f0b1"
+      "duracion": 6.79,
+      "pico": 0.8989,
+      "sha256": "404467b3f4e5"
     },
     {
       "clave": "letras-pregunta-u",
-      "duracion": 7.72,
-      "pico": 0.8987,
-      "sha256": "d504c2205776"
+      "duracion": 6.87,
+      "pico": 0.899,
+      "sha256": "6daa688e7920"
     },
     {
       "clave": "letras-pregunta-v",
-      "duracion": 6.74,
+      "duracion": 6.71,
       "pico": 0.8989,
-      "sha256": "eed57210aef7"
+      "sha256": "c6051b541a5a"
     },
     {
       "clave": "letras-pregunta-w",
-      "duracion": 6.5,
+      "duracion": 6.71,
       "pico": 0.8989,
-      "sha256": "b9d8c6262113"
+      "sha256": "af1ad97aa3a8"
     },
     {
       "clave": "letras-pregunta-x",
-      "duracion": 6.68,
-      "pico": 0.8987,
-      "sha256": "26cdd5627c8b"
+      "duracion": 6.95,
+      "pico": 0.8988,
+      "sha256": "89e17eb4c91f"
     },
     {
       "clave": "letras-pregunta-y",
-      "duracion": 6.72,
-      "pico": 0.8989,
-      "sha256": "e7e6b97bde9a"
+      "duracion": 6.63,
+      "pico": 0.899,
+      "sha256": "acb6582a711c"
     },
     {
       "clave": "letras-pregunta-z",
-      "duracion": 6.04,
-      "pico": 0.8987,
-      "sha256": "1f7ba53aa313"
+      "duracion": 6.79,
+      "pico": 0.8989,
+      "sha256": "076302255b72"
     },
     {
       "clave": "letras-pregunta-ñ",
-      "duracion": 6.18,
-      "pico": 0.8989,
-      "sha256": "33e2baf5329f"
+      "duracion": 6.63,
+      "pico": 0.8987,
+      "sha256": "77cd3c369146"
     },
     {
       "clave": "letras-reintento",
-      "duracion": 6.7,
-      "pico": 0.8984,
-      "sha256": "4b9bf8542a67"
+      "duracion": 5.43,
+      "pico": 0.8989,
+      "sha256": "7cd02190178e"
     },
     {
       "clave": "silabas-acierto",
-      "duracion": 5.02,
-      "pico": 0.8987,
-      "sha256": "f6c651e66c5b"
+      "duracion": 2.87,
+      "pico": 0.899,
+      "sha256": "e3dbb5625abb"
     },
     {
       "clave": "silabas-bienvenida",
-      "duracion": 11.34,
-      "pico": 0.899,
-      "sha256": "791431c5a602"
+      "duracion": 9.19,
+      "pico": 0.8987,
+      "sha256": "b0852c7de13b"
     },
     {
       "clave": "silaba-ba",
@@ -899,171 +899,171 @@
     },
     {
       "clave": "silabas-final",
-      "duracion": 4.26,
-      "pico": 0.8966,
-      "sha256": "aff21f97f526"
+      "duracion": 4.39,
+      "pico": 0.899,
+      "sha256": "eb0ee2883183"
     },
     {
       "clave": "silabas-pista",
-      "duracion": 4.88,
-      "pico": 0.8972,
-      "sha256": "22e3babdb559"
+      "duracion": 3.59,
+      "pico": 0.9033,
+      "sha256": "953fb81d867c"
     },
     {
       "clave": "silabas-pregunta",
-      "duracion": 7.12,
-      "pico": 0.8989,
-      "sha256": "b423aa557994"
+      "duracion": 3.59,
+      "pico": 0.8987,
+      "sha256": "5515d57eaaa6"
     },
     {
       "clave": "silabas-reintento",
-      "duracion": 4.58,
-      "pico": 0.8989,
-      "sha256": "2e015e79fe4f"
+      "duracion": 3.51,
+      "pico": 0.9004,
+      "sha256": "9b782da21ac6"
     },
     {
       "clave": "silabas-repetir",
-      "duracion": 2.78,
-      "pico": 0.8979,
-      "sha256": "6bf677954bf8"
+      "duracion": 1.29,
+      "pico": 0.8992,
+      "sha256": "03e5a79b7d26"
     },
     {
       "clave": "encuentra-acierto",
-      "duracion": 2.04,
-      "pico": 0.8989,
-      "sha256": "522db74fab0f"
+      "duracion": 2.79,
+      "pico": 0.899,
+      "sha256": "bf384ab8e9dd"
     },
     {
       "clave": "encuentra-apoyo",
-      "duracion": 2.3,
-      "pico": 0.8985,
-      "sha256": "53fa36f3b667"
+      "duracion": 4.15,
+      "pico": 0.8991,
+      "sha256": "16f0addd307b"
     },
     {
       "clave": "encuentra-bienvenida",
-      "duracion": 3.5,
-      "pico": 0.899,
-      "sha256": "9b7571b7de39"
+      "duracion": 2.63,
+      "pico": 0.8991,
+      "sha256": "902c64afe760"
     },
     {
       "clave": "encuentra-final",
-      "duracion": 2.88,
-      "pico": 0.8904,
-      "sha256": "c6a0aaeb358c"
+      "duracion": 3.91,
+      "pico": 0.9054,
+      "sha256": "92144cdae0be"
     },
     {
       "clave": "encuentra-instruccion",
-      "duracion": 3.52,
-      "pico": 0.8954,
-      "sha256": "d6a0e12aee7b"
+      "duracion": 4.95,
+      "pico": 0.8989,
+      "sha256": "c0a0b7dc5bad"
     },
     {
       "clave": "encuentra-pista",
-      "duracion": 3.46,
-      "pico": 0.8988,
-      "sha256": "aa801f2e9806"
+      "duracion": 4.31,
+      "pico": 0.8997,
+      "sha256": "bd9f58f0f350"
     },
     {
       "clave": "encuentra-siguiente",
-      "duracion": 2.2,
-      "pico": 0.8989,
-      "sha256": "2bef65cf7cd3"
+      "duracion": 2.31,
+      "pico": 0.9117,
+      "sha256": "6c60a2067354"
     },
     {
       "clave": "ordeno-acierto",
-      "duracion": 1.8,
-      "pico": 0.8987,
-      "sha256": "859352e1e361"
+      "duracion": 2.79,
+      "pico": 0.899,
+      "sha256": "46984ffa5be4"
     },
     {
       "clave": "ordeno-bienvenida",
-      "duracion": 2.88,
-      "pico": 0.8977,
-      "sha256": "fe374f1d61e9"
+      "duracion": 2.47,
+      "pico": 0.8992,
+      "sha256": "8a7486f95e0f"
     },
     {
       "clave": "ordeno-faltan",
-      "duracion": 3.78,
-      "pico": 0.8982,
-      "sha256": "680a967956b7"
+      "duracion": 3.11,
+      "pico": 0.8985,
+      "sha256": "8c150a9de88d"
     },
     {
       "clave": "ordeno-final",
-      "duracion": 3.26,
+      "duracion": 4.47,
       "pico": 0.8987,
-      "sha256": "ac1c02f36fd8"
+      "sha256": "d57ba59fd2dc"
     },
     {
       "clave": "ordeno-instruccion",
-      "duracion": 5.28,
-      "pico": 0.8985,
-      "sha256": "2e5dde652a61"
+      "duracion": 4.23,
+      "pico": 0.8987,
+      "sha256": "a59ef8600a38"
     },
     {
       "clave": "ordeno-pista-quitar",
-      "duracion": 4.5,
+      "duracion": 4.71,
       "pico": 0.8987,
-      "sha256": "154d679d3ab4"
+      "sha256": "8e36547a9d20"
     },
     {
       "clave": "ordeno-pista",
-      "duracion": 3.96,
+      "duracion": 3.75,
       "pico": 0.8989,
-      "sha256": "9b37c8086928"
+      "sha256": "61d775ee684a"
     },
     {
       "clave": "ordeno-quitar",
-      "duracion": 3.14,
-      "pico": 0.8984,
-      "sha256": "188942f1e2dd"
+      "duracion": 3.19,
+      "pico": 0.8987,
+      "sha256": "272a8f48c71f"
     },
     {
       "clave": "ordeno-reintento",
-      "duracion": 4.26,
+      "duracion": 3.27,
       "pico": 0.8988,
-      "sha256": "0182ba1010ab"
+      "sha256": "357ab5215d8f"
     },
     {
       "clave": "ordeno-revisar",
-      "duracion": 2.72,
-      "pico": 0.8989,
-      "sha256": "a562ba42342f"
+      "duracion": 3.59,
+      "pico": 0.8976,
+      "sha256": "e437af5c7f4a"
     },
     {
       "clave": "parejas-acierto",
-      "duracion": 1.9,
-      "pico": 0.8975,
-      "sha256": "9d78a414f924"
+      "duracion": 2.55,
+      "pico": 0.8991,
+      "sha256": "565a3113ebc6"
     },
     {
       "clave": "parejas-bienvenida",
-      "duracion": 5.24,
-      "pico": 0.8986,
-      "sha256": "15280129dfa1"
+      "duracion": 4.39,
+      "pico": 0.8987,
+      "sha256": "7a09ba68c04d"
     },
     {
       "clave": "parejas-elegir-palabra",
-      "duracion": 2.76,
-      "pico": 0.899,
-      "sha256": "d435454d5207"
+      "duracion": 2.43,
+      "pico": 0.8989,
+      "sha256": "fae50b5b6da1"
     },
     {
       "clave": "parejas-final",
-      "duracion": 3.24,
-      "pico": 0.8984,
-      "sha256": "ca95a21d41d2"
+      "duracion": 3.11,
+      "pico": 0.8981,
+      "sha256": "1532dbb338b4"
     },
     {
       "clave": "parejas-primero-imagen",
-      "duracion": 3.5,
-      "pico": 0.8901,
-      "sha256": "c946261e24e1"
+      "duracion": 1.91,
+      "pico": 0.899,
+      "sha256": "ddb5c45f0f31"
     },
     {
       "clave": "parejas-reintento",
-      "duracion": 4.34,
-      "pico": 0.8988,
-      "sha256": "620cd4d43ef3"
+      "duracion": 2.87,
+      "pico": 0.8986,
+      "sha256": "8606c0e3c531"
     },
     {
       "clave": "silaba-col",
@@ -1112,6 +1112,330 @@
       "duracion": 0.48,
       "pico": 0.9019,
       "sha256": "7a07d12447d6"
+    },
+    {
+      "clave": "buho-accesorio-corona",
+      "duracion": 2.69,
+      "pico": 0.8987,
+      "sha256": "288e90262f5f"
+    },
+    {
+      "clave": "buho-accesorio-gorra",
+      "duracion": 2.65,
+      "pico": 0.8983,
+      "sha256": "21ab546f6d86"
+    },
+    {
+      "clave": "buho-accesorio-gorro",
+      "duracion": 3.17,
+      "pico": 0.8983,
+      "sha256": "9cb12e884d3b"
+    },
+    {
+      "clave": "buho-accesorio-lentes",
+      "duracion": 2.87,
+      "pico": 0.8987,
+      "sha256": "e5dca275e9f6"
+    },
+    {
+      "clave": "buho-accesorio-mono",
+      "duracion": 2.55,
+      "pico": 0.8987,
+      "sha256": "9667b1054a26"
+    },
+    {
+      "clave": "buho-accesorio-ninguno",
+      "duracion": 1.97,
+      "pico": 0.8682,
+      "sha256": "0d596faf36a9"
+    },
+    {
+      "clave": "buho-accesorio-sombrero",
+      "duracion": 2.55,
+      "pico": 0.8988,
+      "sha256": "6b457784b4c1"
+    },
+    {
+      "clave": "buho-color-amarillo",
+      "duracion": 2.47,
+      "pico": 0.899,
+      "sha256": "c7a816804168"
+    },
+    {
+      "clave": "buho-color-azul",
+      "duracion": 2.37,
+      "pico": 0.899,
+      "sha256": "b869c3a5aed9"
+    },
+    {
+      "clave": "buho-color-morado",
+      "duracion": 2.79,
+      "pico": 0.8991,
+      "sha256": "c8c014894658"
+    },
+    {
+      "clave": "buho-color-naranja",
+      "duracion": 3.73,
+      "pico": 0.8962,
+      "sha256": "3acf951be9e7"
+    },
+    {
+      "clave": "buho-color-rojo",
+      "duracion": 3.09,
+      "pico": 0.8987,
+      "sha256": "5b9fd82ac058"
+    },
+    {
+      "clave": "buho-color-rosado",
+      "duracion": 3.05,
+      "pico": 0.8979,
+      "sha256": "5dc3692a1a8f"
+    },
+    {
+      "clave": "buho-color-turquesa",
+      "duracion": 2.71,
+      "pico": 0.8977,
+      "sha256": "fa52dfaf700c"
+    },
+    {
+      "clave": "buho-color-verde",
+      "duracion": 3.19,
+      "pico": 0.8986,
+      "sha256": "c6ee98eef7d2"
+    },
+    {
+      "clave": "buho-error-guardar",
+      "duracion": 2.39,
+      "pico": 0.8987,
+      "sha256": "a1d66a3f1318"
+    },
+    {
+      "clave": "buho-felicitacion",
+      "duracion": 4.55,
+      "pico": 0.8991,
+      "sha256": "54422639fe62"
+    },
+    {
+      "clave": "buho-frase-1",
+      "duracion": 2.15,
+      "pico": 0.9027,
+      "sha256": "c1d742565d00"
+    },
+    {
+      "clave": "buho-frase-2",
+      "duracion": 2.79,
+      "pico": 0.899,
+      "sha256": "71ca244fa403"
+    },
+    {
+      "clave": "buho-frase-3",
+      "duracion": 1.61,
+      "pico": 0.8952,
+      "sha256": "54c2cf91885a"
+    },
+    {
+      "clave": "buho-frase-4",
+      "duracion": 2.89,
+      "pico": 0.8988,
+      "sha256": "bf8031f1e880"
+    },
+    {
+      "clave": "buho-frase-5",
+      "duracion": 2.01,
+      "pico": 0.925,
+      "sha256": "82889d138e31"
+    },
+    {
+      "clave": "cuento-1",
+      "duracion": 12.07,
+      "pico": 0.8991,
+      "sha256": "369a0f7f7675"
+    },
+    {
+      "clave": "cuento-2",
+      "duracion": 11.19,
+      "pico": 0.899,
+      "sha256": "5f97e2226392"
+    },
+    {
+      "clave": "cuento-3",
+      "duracion": 13.19,
+      "pico": 0.899,
+      "sha256": "79b193450f3c"
+    },
+    {
+      "clave": "inicio-hola",
+      "duracion": 2.15,
+      "pico": 0.899,
+      "sha256": "62bc7f750e8c"
+    },
+    {
+      "clave": "inicio-nombre",
+      "duracion": 2.39,
+      "pico": 0.899,
+      "sha256": "9714c713cd2e"
+    },
+    {
+      "clave": "mj-lluvia-atrapa",
+      "duracion": 1.59,
+      "pico": 0.9099,
+      "sha256": "6aeb6d76e4ed"
+    },
+    {
+      "clave": "mj-lluvia-instruccion",
+      "duracion": 6.55,
+      "pico": 0.8991,
+      "sha256": "f43175e6fefb"
+    },
+    {
+      "clave": "mj-memoria-letras",
+      "duracion": 3.51,
+      "pico": 0.898,
+      "sha256": "a80e9dcbbd78"
+    },
+    {
+      "clave": "mj-memoria-palabras",
+      "duracion": 2.63,
+      "pico": 0.8989,
+      "sha256": "ea40467af2b3"
+    },
+    {
+      "clave": "mj-mitades",
+      "duracion": 4.47,
+      "pico": 0.8991,
+      "sha256": "cdd66d9c50b1"
+    },
+    {
+      "clave": "mj-saltarin-instruccion",
+      "duracion": 5.27,
+      "pico": 0.8987,
+      "sha256": "cdd00e6b8cb9"
+    },
+    {
+      "clave": "mj-saltarin-orden",
+      "duracion": 1.27,
+      "pico": 0.8886,
+      "sha256": "c66454fea8e7"
+    },
+    {
+      "clave": "palabra-caballo",
+      "duracion": 0.95,
+      "pico": 0.8519,
+      "sha256": "f11749f9ec6b"
+    },
+    {
+      "clave": "palabra-casa",
+      "duracion": 0.95,
+      "pico": 0.9112,
+      "sha256": "79b60e8c58ee"
+    },
+    {
+      "clave": "palabra-conejo",
+      "duracion": 1.03,
+      "pico": 0.8465,
+      "sha256": "89ca55c83e7e"
+    },
+    {
+      "clave": "palabra-dado",
+      "duracion": 0.95,
+      "pico": 0.8904,
+      "sha256": "58dce6529d22"
+    },
+    {
+      "clave": "palabra-dedo",
+      "duracion": 0.95,
+      "pico": 0.8332,
+      "sha256": "6093f0e4821d"
+    },
+    {
+      "clave": "palabra-gato",
+      "duracion": 0.95,
+      "pico": 0.9175,
+      "sha256": "b172755ad845"
+    },
+    {
+      "clave": "palabra-helado",
+      "duracion": 1.11,
+      "pico": 0.8608,
+      "sha256": "23ffed4e854a"
+    },
+    {
+      "clave": "palabra-luna",
+      "duracion": 1.03,
+      "pico": 0.6863,
+      "sha256": "80836ddb0e26"
+    },
+    {
+      "clave": "palabra-lupa",
+      "duracion": 1.03,
+      "pico": 0.8348,
+      "sha256": "c56d7b7841cd"
+    },
+    {
+      "clave": "palabra-mano",
+      "duracion": 0.95,
+      "pico": 0.8996,
+      "sha256": "4b5e9e3ed4c0"
+    },
+    {
+      "clave": "palabra-manzana",
+      "duracion": 1.19,
+      "pico": 0.9171,
+      "sha256": "5cd753c3768f"
+    },
+    {
+      "clave": "palabra-mapa",
+      "duracion": 0.95,
+      "pico": 0.9129,
+      "sha256": "7ed51c9306ac"
+    },
+    {
+      "clave": "palabra-mariposa",
+      "duracion": 1.11,
+      "pico": 0.9092,
+      "sha256": "a00b5d0a30df"
+    },
+    {
+      "clave": "palabra-mono",
+      "duracion": 0.95,
+      "pico": 0.8622,
+      "sha256": "b99451b80bd2"
+    },
+    {
+      "clave": "palabra-pato",
+      "duracion": 0.87,
+      "pico": 0.9044,
+      "sha256": "82e28fab718f"
+    },
+    {
+      "clave": "palabra-pelota",
+      "duracion": 1.03,
+      "pico": 0.8761,
+      "sha256": "01749ea2a0f3"
+    },
+    {
+      "clave": "palabra-regalo",
+      "duracion": 1.19,
+      "pico": 0.8674,
+      "sha256": "70e0899595f4"
+    },
+    {
+      "clave": "palabra-sapo",
+      "duracion": 1.03,
+      "pico": 0.8991,
+      "sha256": "1c98507d9433"
+    },
+    {
+      "clave": "palabra-tomate",
+      "duracion": 0.95,
+      "pico": 0.8544,
+      "sha256": "7755c1cd6bf8"
+    },
+    {
+      "clave": "inicio-premio",
+      "duracion": 3.07,
+      "pico": 0.8992,
+      "sha256": "1c374d2126cd"
     }
   ]
 }

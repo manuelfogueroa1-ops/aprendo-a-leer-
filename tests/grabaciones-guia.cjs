@@ -165,7 +165,7 @@ const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
 
     const manifest = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../frontend/grabaciones.js'), 'utf8').replace('window.GrabacionesLectura = ', '').replace(/;\s*$/, ''));
     const keys = Object.keys(manifest.clips).filter(key => /^(parejas|encuentra|ordeno)-/.test(key));
-    assert.equal(Object.keys(manifest.clips).length, 185);
+    assert.equal(Object.keys(manifest.clips).length, Object.keys(JSON.parse(fs.readFileSync(path.join(__dirname, '../scripts/audios-elevenlabs.json'), 'utf8'))).filter(clave => !clave.startsWith('_')).length);
     assert.deepEqual(manifest.perfilVoz, { nombre: 'grave', semitonos: -2.5 });
     const source = fs.readFileSync(path.resolve(__dirname, '../frontend/actividades/silabas.js'), 'utf8');
     const questions = vm.runInNewContext(source.split('const $')[0] + '; questions');

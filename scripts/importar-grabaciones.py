@@ -15,6 +15,8 @@ parser = argparse.ArgumentParser()
 parser.add_argument('carpeta', type=Path)
 parser.add_argument('--complementar', action='store_true', help='Agrega audios sin retirar los clips ya importados.')
 parser.add_argument('--archivos', nargs='+', help='Procesa solo estos nombres de archivo dentro de la carpeta.')
+parser.add_argument('--margen-final', type=float, default=.30, help='Segundos de cola natural que se conservan tras la última voz en clips sueltos (frases, sílabas, letras).')
+parser.add_argument('--cola', type=float, default=.15, help='Segundos de silencio que se agregan al final de cada clip suelto para que no suene cortado.')
 args = parser.parse_args()
 root = Path(__file__).resolve().parent.parent
 destination = root / 'frontend/assets/audio/grabaciones'
@@ -27,17 +29,17 @@ report_path = destination / 'informe-importacion.json'
 previous_report = json.loads(report_path.read_text(encoding='utf-8')) if args.complementar and report_path.exists() else {}
 report = previous_report.get('clips', []).copy()
 
-def speech_ranges(samples, sample_rate, factor=.005):
+def speech_ranges(samples, sample_rate, factor=.005, tail=.16):
     frame = int(sample_rate * .02)
     rms = np.array([np.sqrt(np.mean(samples[i:i+frame] ** 2)) for i in range(0, len(samples), frame)])
     threshold = max(.0003, float(np.percentile(rms, 20)) * 3, float(rms.max()) * factor)
     active = np.flatnonzero(rms > threshold)
     groups = np.split(active, np.flatnonzero(np.diff(active) > 12) + 1)
     return [(max(0, int(group[0] * frame - .12 * sample_rate)),
-             min(len(samples), int((group[-1] + 1) * frame + .16 * sample_rate)))
+             min(len(samples), int((group[-1] + 1) * frame + tail * sample_rate)))
             for group in groups if len(group) >= 4]
 
-def save(key, samples, sample_rate, source, start=0, end=None):
+def save(key, samples, sample_rate, source, start=0, end=None, cola=0):
     if not len(samples) or np.max(np.abs(samples)) < .0001:
         raise ValueError(f'Audio sin voz: {key}')
     peak = float(np.max(np.abs(samples)))
@@ -48,6 +50,8 @@ def save(key, samples, sample_rate, source, start=0, end=None):
     fade = min(int(sample_rate * .005), len(samples) // 2)
     samples[:fade] *= np.linspace(0, 1, fade)
     samples[-fade:] *= np.linspace(1, 0, fade)
+    if cola:
+        samples = np.concatenate([samples, np.zeros(int(sample_rate * cola))])
     filename = key.replace('ñ', 'enie') + '.wav'
     sf.write(destination / filename, samples, sample_rate, subtype='PCM_16')
     version = hashlib.sha256((destination / filename).read_bytes()).hexdigest()[:12]
@@ -66,7 +70,7 @@ if missing_files:
     parser.error('No se encontraron los archivos: ' + ', '.join(missing_files))
 families = previous_report.get('familias', []).copy()
 for file in files:
-    if not re.fullmatch(r'(letras|silabas|silaba|parejas|encuentra|ordeno)-[\w-]+', file.stem):
+    if not re.fullmatch(r'(letras|silabas|silaba|parejas|encuentra|ordeno|buho|inicio|mj|palabra|cuento)-[\w-]+', file.stem):
         continue
     shutil.copy2(file, originals / file.name)
     try:
@@ -94,8 +98,9 @@ for file in files:
         for vowel, (start, end) in zip('aeiou', ranges):
             save(f'silaba-{family}{vowel}', samples[start:end].copy(), sample_rate, file.name, start, end)
     else:
+        ranges = speech_ranges(samples, sample_rate, tail=args.margen_final)
         start, end = ranges[0][0], ranges[-1][1]
-        save(file.stem.replace('letras-preguntas-', 'letras-pregunta-'), samples[start:end].copy(), sample_rate, file.name, start, end)
+        save(file.stem.replace('letras-preguntas-', 'letras-pregunta-'), samples[start:end].copy(), sample_rate, file.name, start, end, cola=args.cola)
 
 letters_source = (root / 'frontend/actividades/letras-iniciales.js').read_text(encoding='utf-8')
 letters = re.findall(r"\{ letter: '([^']+)'", letters_source)

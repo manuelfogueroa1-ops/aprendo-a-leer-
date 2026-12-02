@@ -169,7 +169,7 @@ async function loadStudentCards() {
             method: 'POST',
             body: JSON.stringify({})
           });
-          decir(`Hola, ${result.estudiante.Nombre}`);
+          decir('¡Hola! ¡Vamos a aprender!');
           showStudentActivities(result.estudiante);
         } catch (error) {
           status.textContent = error.message;

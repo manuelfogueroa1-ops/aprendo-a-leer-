@@ -33,7 +33,16 @@
     return available.find(voice => id(voice) === preferred)
       || available.sort((a, b) => score(b) - score(a))[0] || null;
   }
+  // Si ya existe una grabación para este texto exacto (búho, inicio, minijuegos, palabras, cuentos), se usa en vez de la voz sintética.
+  const normalizar = texto => String(texto ?? '').normalize('NFC').toLowerCase().replace(/ñ/g, '~').normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9~]+/g, ' ').trim();
+  function claveDeTexto(texto) {
+    const clave = window.GrabacionesLectura?.textos?.[normalizar(texto)];
+    return clave && clip(clave) ? clave : null;
+  }
   function crear(texto, { tipo = 'lectura' } = {}) {
+    const claveGrabada = claveDeTexto(texto);
+    if (claveGrabada) return crearGrabacion(claveGrabada);
     const utterance = typeof SpeechSynthesisUtterance === 'function' ? new SpeechSynthesisUtterance(texto) : new EventTarget();
     utterance.text = texto;
     const voice = seleccionada();
