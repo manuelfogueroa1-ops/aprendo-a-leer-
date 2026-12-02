@@ -258,8 +258,8 @@ window.GrabacionesLectura = {
       "duracion": 0.64
     },
     "silaba-ca": {
-      "url": "/assets/audio/grabaciones/grave/silaba-ca.wav?v=fd0e627dbcd9",
-      "duracion": 0.78
+      "url": "/assets/audio/grabaciones/grave/silaba-ca.wav?v=7bd4debac311",
+      "duracion": 0.79
     },
     "silaba-ce": {
       "url": "/assets/audio/grabaciones/grave/silaba-ce.wav?v=da4497cf9e6e",
@@ -710,8 +710,8 @@ window.GrabacionesLectura = {
       "duracion": 2.87
     },
     "silaba-col": {
-      "url": "/assets/audio/grabaciones/grave/silaba-col.wav?v=7685f1cc5c98",
-      "duracion": 0.66
+      "url": "/assets/audio/grabaciones/grave/silaba-col.wav?v=4e34d158c67f",
+      "duracion": 0.95
     },
     "silaba-es": {
       "url": "/assets/audio/grabaciones/grave/silaba-es.wav?v=65aebb57a5b9",

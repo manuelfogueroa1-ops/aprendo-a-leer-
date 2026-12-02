@@ -145,7 +145,15 @@ function renderChoices() {
     button.className = 'choice-button';
     button.textContent = letter.toLocaleUpperCase('es-CL');
     button.setAttribute('aria-label', `Elegir la letra ${letter.toLocaleUpperCase('es-CL')}`);
-    button.addEventListener('click', () => choose(letter));
+    button.addEventListener('click', () => {
+      // Cada opción usa la grabación humana ya disponible para esa letra.
+      // Así el niño escucha exactamente la alternativa que acaba de tocar.
+      const clave = `letras-nombre-${letter}`;
+      if (window.VozInfantil?.tieneGrabacion?.(clave)) {
+        window.VozInfantil.reproducir(window.VozInfantil.crearGrabacion(clave));
+      }
+      choose(letter);
+    });
     return button;
   }));
 }

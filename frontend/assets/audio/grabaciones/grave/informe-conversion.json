@@ -389,9 +389,9 @@
     },
     {
       "clave": "silaba-ca",
-      "duracion": 0.78,
-      "pico": 0.8036,
-      "sha256": "fd0e627dbcd9"
+      "duracion": 0.79,
+      "pico": 0.9108,
+      "sha256": "7bd4debac311"
     },
     {
       "clave": "silaba-ce",
@@ -1067,9 +1067,9 @@
     },
     {
       "clave": "silaba-col",
-      "duracion": 0.66,
-      "pico": 0.874,
-      "sha256": "7685f1cc5c98"
+      "duracion": 0.95,
+      "pico": 0.8564,
+      "sha256": "4e34d158c67f"
     },
     {
       "clave": "silaba-es",

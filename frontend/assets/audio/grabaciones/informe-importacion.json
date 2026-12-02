@@ -278,14 +278,6 @@
       "ganancia": 1.475
     },
     {
-      "clave": "silaba-ca",
-      "origen": "silaba-ca.mp3",
-      "inicio": 0.0,
-      "fin": 0.78,
-      "duracion": 0.78,
-      "ganancia": 1.313
-    },
-    {
       "clave": "silaba-ce",
       "origen": "silaba-ce.mp3",
       "inicio": 0.0,
@@ -308,14 +300,6 @@
       "fin": 0.58,
       "duracion": 0.58,
       "ganancia": 0.997
-    },
-    {
-      "clave": "silaba-col",
-      "origen": "silaba-col.mp3",
-      "inicio": 0.0,
-      "fin": 0.66,
-      "duracion": 0.66,
-      "ganancia": 0.985
     },
     {
       "clave": "silaba-cu",
@@ -1932,6 +1916,22 @@
       "fin": 2.92,
       "duracion": 3.07,
       "ganancia": 0.964
+    },
+    {
+      "clave": "silaba-ca",
+      "origen": "ca-a.mp3",
+      "inicio": 0.0,
+      "fin": 0.64,
+      "duracion": 0.79,
+      "ganancia": 1.171
+    },
+    {
+      "clave": "silaba-col",
+      "origen": "col-c.mp3",
+      "inicio": 0.0,
+      "fin": 0.8,
+      "duracion": 0.95,
+      "ganancia": 1.182
     }
   ],
   "bienvenidaLetrasDisponible": false

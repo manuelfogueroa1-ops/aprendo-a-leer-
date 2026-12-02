@@ -69,8 +69,12 @@ missing_files = [str(file) for file in files if not file.is_file()]
 if missing_files:
     parser.error('No se encontraron los archivos: ' + ', '.join(missing_files))
 families = previous_report.get('familias', []).copy()
+# Algunas tomas de prueba tienen nombres descriptivos, distintos de la etiqueta
+# que ocupa la aplicación. Se importan solo con esta equivalencia explícita.
+aliases = {'ca-a': 'silaba-ca', 'col-c': 'silaba-col'}
 for file in files:
-    if not re.fullmatch(r'(letras|silabas|silaba|parejas|encuentra|ordeno|buho|inicio|mj|palabra|cuento)-[\w-]+', file.stem):
+    key = aliases.get(file.stem, file.stem)
+    if not re.fullmatch(r'(letras|silabas|silaba|parejas|encuentra|ordeno|buho|inicio|mj|palabra|cuento)-[\w-]+', key):
         continue
     shutil.copy2(file, originals / file.name)
     try:
@@ -100,7 +104,7 @@ for file in files:
     else:
         ranges = speech_ranges(samples, sample_rate, tail=args.margen_final)
         start, end = ranges[0][0], ranges[-1][1]
-        save(file.stem.replace('letras-preguntas-', 'letras-pregunta-'), samples[start:end].copy(), sample_rate, file.name, start, end, cola=args.cola)
+        save(key.replace('letras-preguntas-', 'letras-pregunta-'), samples[start:end].copy(), sample_rate, file.name, start, end, cola=args.cola)
 
 letters_source = (root / 'frontend/actividades/letras-iniciales.js').read_text(encoding='utf-8')
 letters = re.findall(r"\{ letter: '([^']+)'", letters_source)

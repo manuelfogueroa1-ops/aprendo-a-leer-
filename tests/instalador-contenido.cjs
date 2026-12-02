@@ -9,7 +9,9 @@ const root = path.resolve(__dirname, '..');
 const archive = path.join(root, 'dist/win-unpacked/resources/app.asar');
 const packaged = name => asar.extractFile(archive, path.normalize(name));
 const manifest = JSON.parse(packaged('frontend/grabaciones.js').toString().replace('window.GrabacionesLectura = ', '').replace(/;\s*$/, ''));
-assert.equal(Object.keys(manifest.clips).length, Object.keys(JSON.parse(fs.readFileSync(path.join(__dirname, '../scripts/audios-elevenlabs.json'), 'utf8'))).filter(clave => !clave.startsWith('_')).length);
+const etiquetasElevenLabs = Object.keys(JSON.parse(fs.readFileSync(path.join(__dirname, '../scripts/audios-elevenlabs.json'), 'utf8'))).filter(clave => !clave.startsWith('_'));
+for (const clave of etiquetasElevenLabs) assert.ok(manifest.clips[clave], `Falta la grabación: ${clave}`);
+assert.ok(Object.keys(manifest.clips).length >= etiquetasElevenLabs.length, 'Faltan grabaciones en el catálogo.');
 assert.deepEqual(manifest.perfilVoz, { nombre: 'natural', semitonos: 0 });
 for (const file of ['backend/sync.js', 'frontend/index.html', 'frontend/fuentes.css', 'frontend/grabaciones.js', 'frontend/voz.js', 'frontend/actividades/actividad.js', 'frontend/actividades/cuento.css',
   ...['letra', 'silabas', 'unir-palabra-imagen', 'letras-iniciales', 'silabas-iniciales', 'cuento'].flatMap(name => [`frontend/actividades/${name}.js`, `frontend/actividades/${name}.html`])]) {
