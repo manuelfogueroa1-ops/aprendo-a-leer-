@@ -24,6 +24,7 @@ const version = require('../package.json').version;
 assert.equal(JSON.parse(packaged('package.json').toString()).version, version);
 const files = asar.listPackage(archive);
 assert.equal(files.some(file => /(?:^|[/\\])\.env$|\.sqlite(?:-|$)/i.test(file)), false, 'El paquete no debe incluir claves ni registros locales.');
+assert.equal(files.some(file => /assets[/\\]audio[/\\](?:grabaciones[/\\]originales|grabaciones[/\\][^/\\]+\.wav$|piper|kokoro|muestras-timbre)/.test(file)), false, 'El paquete solo debe incluir los audios de grabaciones/grave.');
 console.log(`OK: paquete ${version}, todas las grabaciones con tono suave y actividades actuales; sin base de datos ni .env.`);
 
 const temporaryParent = path.join(root, '.tmp-desktop-tests');

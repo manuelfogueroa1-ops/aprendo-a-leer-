@@ -1,6 +1,6 @@
 {
   "name": "aprendo-a-leer",
-  "version": "1.2.10",
+  "version": "1.2.11",
   "private": true,
   "description": "Aprendo a Leer · aplicación educativa para Windows",
   "main": "electron/main.js",
@@ -18,7 +18,8 @@
     "test:reset": "node tests/reinicio-docente.cjs",
     "test:sync": "node tests/sincronizacion.cjs",
     "central": "node servidor-central/server.js",
-    "central:prueba": "node servidor-central/probar-local.js"
+    "central:prueba": "node servidor-central/probar-local.js",
+    "test:instalador": "node tests/instalador-contenido.cjs"
   },
   "engines": {
     "node": ">=22.5.0"
@@ -53,6 +54,11 @@
       "!**/.env",
       "!backend/data/**/*",
       "!tests/**/*",
+      "!frontend/assets/audio/grabaciones/originales/**",
+      "!frontend/assets/audio/grabaciones/*.wav",
+      "!frontend/assets/audio/piper/**",
+      "!frontend/assets/audio/kokoro/**",
+      "!frontend/assets/audio/muestras-timbre/**",
       "!dist/**/*"
     ],
     "win": {

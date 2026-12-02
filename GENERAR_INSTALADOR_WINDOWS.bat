@@ -20,17 +20,27 @@ if errorlevel 1 (
     goto :error
 )
 
-echo [1/2] Instalando las herramientas de compilacion...
+echo [1/3] Instalando las herramientas de compilacion...
 call npm install --no-audit --no-fund
 if errorlevel 1 goto :error
 
 echo.
-echo [2/2] Generando el instalador .exe...
+echo [2/3] Generando el instalador .exe...
 call npm run dist:win
 if errorlevel 1 goto :error
 
 echo.
-echo OK. Instalador generado en la carpeta dist.
+echo [3/3] Verificando el contenido del instalador...
+call npm run test:instalador
+if errorlevel 1 (
+    echo.
+    echo AVISO: la verificacion encontro diferencias. Revisa el mensaje de arriba antes de entregar el instalador.
+) else (
+    echo Verificacion correcta: audios, version y servidor incluidos.
+)
+
+echo.
+echo Instalador generado en la carpeta dist.
 explorer "%CD%\dist"
 echo.
 pause
