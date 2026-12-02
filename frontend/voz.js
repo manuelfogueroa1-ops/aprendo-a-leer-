@@ -33,7 +33,16 @@
     return available.find(voice => id(voice) === preferred)
       || available.sort((a, b) => score(b) - score(a))[0] || null;
   }
+  // Si ya existe una grabación para este texto exacto (búho, inicio, minijuegos, palabras, cuentos), se usa en vez de la voz sintética.
+  const normalizar = texto => String(texto ?? '').normalize('NFC').toLowerCase().replace(/ñ/g, '~').normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9~]+/g, ' ').trim();
+  function claveDeTexto(texto) {
+    const clave = window.GrabacionesLectura?.textos?.[normalizar(texto)];
+    return clave && clip(clave) ? clave : null;
+  }
   function crear(texto, { tipo = 'lectura' } = {}) {
+    const claveGrabada = claveDeTexto(texto);
+    if (claveGrabada) return crearGrabacion(claveGrabada);
     const utterance = typeof SpeechSynthesisUtterance === 'function' ? new SpeechSynthesisUtterance(texto) : new EventTarget();
     utterance.text = texto;
     const voice = seleccionada();
@@ -196,46 +205,7 @@
     refreshPanel();
   }).catch(() => {});
 
-  function configurarPanel() {
-    const select = document.querySelector('#readingVoice');
-    const preview = document.querySelector('#previewReadingVoice');
-    const status = document.querySelector('#readingVoiceStatus');
-    const syllablePreview = document.querySelector('#previewSyllableVoice');
-    const wordPreview = document.querySelector('#previewWordVoice');
-    const recordedPreview = document.querySelector('#previewRecordedVoice');
-    if (!select) return;
-    const refresh = () => {
-      const available = voces();
-      const current = seleccionada();
-      select.replaceChildren(new Option('Automática (recomendada)', ''));
-      available.forEach(voice => select.add(new Option(`${voice.name} · ${voice.lang}`, id(voice))));
-      select.value = available.some(voice => id(voice) === preferred) ? preferred : '';
-      select.disabled = preview.disabled = !disponible() || !available.length;
-      if (syllablePreview) syllablePreview.disabled = preview.disabled;
-      if (wordPreview) wordPreview.disabled = preview.disabled;
-      status.textContent = current
-        ? current.piper
-          ? piperFailed ? 'La voz local no pudo reproducirse. Se usó la voz del navegador; puedes volver a intentarlo.' : `Voz en uso: ${current.name}. Generación gratuita en el servidor local, sin conexión a una API externa.`
-          : `Voz en uso: ${current.name}. La elección se conserva en este navegador y se aplica a todas las actividades.`
-        : 'Todavía no hay voces en español disponibles. Se usará la voz que permita el navegador.';
-    };
-    refreshPanel = refresh;
-    select.addEventListener('change', () => { elegir(select.value); cancelar(); refresh(); });
-    preview.addEventListener('click', () => {
-      hablar('¡Hola! Soy tu amigo búho. Vamos a aprender a leer juntos. Escucha con calma: la casa, la luna y el sol.', { tipo: 'animo' });
-    });
-    syllablePreview?.addEventListener('click', () => hablar('pa, pe, pi, po, pu. ma, me, mi, mo, mu.', { tipo: 'letras' }));
-    wordPreview?.addEventListener('click', () => hablar('La casa. La luna. El gato. La pelota.'));
-    if (recordedPreview) {
-      recordedPreview.hidden = !clip('silabas-bienvenida');
-      recordedPreview.addEventListener('click', () => secuencia(['silabas-bienvenida']));
-    }
-    synth?.addEventListener('voiceschanged', refresh);
-    refresh();
-  }
   // Algunos navegadores publican sus voces después de cargar la página.
   synth?.getVoices();
   window.addEventListener?.('pagehide', cancelar);
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', configurarPanel, { once: true });
-  else configurarPanel();
 })();

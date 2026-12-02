@@ -5,9 +5,11 @@ originales preparados, por lo que repetir el proceso no acumula el efecto.
 """
 import hashlib
 import json
+import re
 import shutil
 import subprocess
 import tempfile
+import unicodedata
 from pathlib import Path
 
 import numpy as np
@@ -59,8 +61,25 @@ with tempfile.TemporaryDirectory(prefix='.voz-grave-', dir=SOURCE) as temporary:
         shutil.copy2(file, destination / file.name)
 
 manifest['perfilVoz'] = {'nombre': 'natural', 'semitonos': semitones}
+
+# Textos que la app dice fuera de las actividades (búho, inicio, minijuegos, palabras, cuentos):
+# frontend/voz.js usa estas grabaciones cuando el texto coincide. Misma normalización que voz.js.
+def normalizar(texto):
+    texto = unicodedata.normalize('NFC', texto).lower().replace('ñ', '~')
+    texto = ''.join(c for c in unicodedata.normalize('NFD', texto) if unicodedata.category(c) != 'Mn')
+    return re.sub(r'[^a-z0-9~]+', ' ', texto).strip()
+
+GUION = ROOT / 'scripts/audios-elevenlabs.json'
+textos = {}
+if GUION.is_file():
+    for clave, valor in json.loads(GUION.read_text(encoding='utf-8')).items():
+        if not re.match(r'(buho|inicio|mj|palabra|cuento)-', clave) or clave not in manifest['clips']:
+            continue
+        texto = valor.get('coincide', valor['texto']) if isinstance(valor, dict) else valor
+        textos.setdefault(normalizar(texto), clave)
+manifest['textos'] = textos
 manifest_tmp = MANIFEST.with_suffix('.js.tmp')
 manifest_tmp.write_text(PREFIX + json.dumps(manifest, ensure_ascii=False, indent=2) + ';\n', encoding='utf-8')
 manifest_tmp.replace(MANIFEST)
 (destination / 'informe-conversion.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
-print(f"Voz natural preparada en {len(report['clips'])} clips. Fuentes intactas; duración y nivel verificados.")
+print(f"Voz natural preparada en {len(report['clips'])} clips ({len(textos)} textos de la app enlazados). Fuentes intactas; duración y nivel verificados.")

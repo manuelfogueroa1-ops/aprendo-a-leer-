@@ -349,7 +349,7 @@
     '¡Hola! Soy tu amigo búho 🦉',
     '¡Tú puedes! Vamos a leer juntos.',
     '¡Qué bien lo haces!',
-    'Cada letra te hace más sabio/a.',
+    'Cada letra te hace más sabio o sabia.',
     '¡Vamos a aprender algo nuevo!'
   ];
   let ultima = -1;

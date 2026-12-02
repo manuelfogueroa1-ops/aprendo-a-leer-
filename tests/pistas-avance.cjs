@@ -129,23 +129,6 @@ async function esperar(check) {
     await teacherPage.route('https://fonts.googleapis.com/**', route => route.abort());
     await teacherPage.goto('/');
     await teacherPage.locator('#teacherLink').click();
-    await teacherPage.waitForFunction(() => window.VozInfantil.voces().length > 0);
-    const availableVoices = await teacherPage.evaluate(() => VozInfantil.voces().map(voice => ({ id: voice.voiceURI || voice.name, name: voice.name })));
-    const alternate = availableVoices.find(voice => /pablo/i.test(voice.name)) || availableVoices[0];
-    await teacherPage.locator('#readingVoice').selectOption(alternate.id);
-    await teacherPage.evaluate(() => {
-      window.speechSynthesis.speak = utterance => {
-        window.testVoicePreview = { text: utterance.text, name: utterance.voice?.name, pitch: utterance.pitch };
-      };
-    });
-    await teacherPage.locator('#previewReadingVoice').click();
-    const preview = await teacherPage.evaluate(() => window.testVoicePreview);
-    assert.equal(preview.name, alternate.name);
-    assert.equal(preview.pitch, 1);
-    assert.match(preview.text, /amigo búho/);
-    await teacherPage.reload();
-    await teacherPage.locator('#teacherLink').click();
-    assert.equal(await teacherPage.evaluate(() => VozInfantil.seleccionada()?.name), alternate.name);
     await teacherPage.locator('#teacherStudentCards [data-id="1"]').click();
     const detail = teacherPage.locator(`details[data-intento="${pausedRow.ResultadoID}"]`);
     await detail.locator('summary').click();

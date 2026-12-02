@@ -36,7 +36,11 @@ MJ.registrar('saltarin', {
     const buho = { x: W / 2, y: H - 30, vy: SALTO, vx: 0, h: alto };
 
     const azar = (a, b) => a + Math.random() * (b - a);
-    const partesVoz = [{ texto: `Guía al búho con tu dedo o con las flechas. Atrapa las letras de la palabra ${objetivo.palabra}, en orden.` }];
+    const partesVoz = [
+      { texto: 'Guía al búho con tu dedo o con las flechas. Atrapa las letras de la palabra' },
+      { texto: objetivo.palabra },
+      { texto: 'en orden.' }
+    ];
     const decir = () => ctx.hablarPartes(partesVoz);
     ctx.instruccion(`Guía al búho para atrapar las letras en orden: ${objetivo.palabra.toUpperCase()}`);
 
